@@ -1,0 +1,1039 @@
+Batch_ID,Production_Date,Shift,Line,Product,Category,Inspector,pH,Viscosity_cP,Target_Weight_g,Fill_Weight_g,Temperature_C,Units_Produced,Defective_Units,QC_Status
+B26-0560,27/08/2026,Night,Line 3,Coffee Body Scrub,Scrub   ,null,5.78,27458,250,249.6,31.1,1950,18,Pass
+B26-0475,20 Mar 2026,Morning,Line 1,Hair Styling Gel,Gel,Ahmed Ali,6.35,17274,300,298.9,27.4,4800,53,Pass
+B26-0285,2026-09-26,Night,Line  1,Coffee Body Scrub,Scrub,Omar Said,6.12,null,250,248.9,31.7,4400,45,Pass
+B26-0935,02 Mar 2026,Night,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,null,N/A,360,359.3,35.2,4200,27,Pass
+B26-0985,2026-05-20,Morning,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.62,16388,300,297.0,-99,3750,26,Pass
+B26-0990,2026-04-12,Morning,Line 1,Coffee Body Scrub,Scrub,SARA ADEL,5.66,31234,250,255.1,27.4,4150,50,Pass
+B26-0240,2026-11-30,Evening,Line 2,Moisturizing Cream,Cream   ,Mona Hassan,5.82,25934,200,199.8,38.4,2750,63,Hold
+B26-0063,2026-11-12,Morning,Line 2   ,Coffee Body Scrub,Scrub,Sara Adel,5.9,27562,250,246.8,32.2,3200,33,Pass
+B26-0417,13/02/2026,Night,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil,5.86,32805,250,N/A,32.3,2900,44,passed
+B26-0338,2026-01-15,Night,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,null,29052,250,251.2,28.5,2900,18,Pass
+B26-0323,2026-08-30,Morning,Line 2,Moisturizing Cream,Cream,Ahmed Ali,5.68,25176 cP,200,202.5,41.0,2650,22,Pass
+B26-0442,2026-10-25,Morning,Line 2,Moisturizing Cream,Cream,Sara Adel,6.08,26336,200,201.3,40.6,3150,30,pass 
+B26-0172,30/11/2026,Evening,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.75,30667,250,253.8,31.7,4950,55,Pass
+B26-0155,2026-08-23,Night,Ln-2,Argan Shampoo,Shampoo,null,5.64,4548,400,402.6 g,27.0,3500,61,Pass
+B26-0547,2026-10-12,Morning,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.57,26994 cP,250,247.0,31.7,4100,50,Pass
+B26-0119,2026-05-28,Night,Line 2,Argan Shampoo,Shampoo   ,Ahmed Ali,5.33,4327,400,397.1,29.5,4550,56,Pass
+B26-0888,2026-06-26,Night,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.67,18074,300,305.9,30.7,4850,44,Pass
+B26-0205,24/10/2026,Evening,Line 1,Keratin Conditioner,Conditioner,-,4.41,9292,360,358.3,33.2,1850,25,Pass
+B26-0864,2026-02-22,Night,Line 1,Hair Styling Gel,Gel,Ahmed Ali,6.36,16361,300,290.3,30.2,4200,91,Fail
+B26-0945,2026-02-19,evening,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,3.97,10170,360,354.9,35.0,2450,51,Pass
+B26-0328,2026-11-18,Morning,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.09,9507,360,364.7,-,1900,36,passed
+B26-0452,09 May 2026,Morning,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.15,9910,360,357.5,35.8,2150,28,Pass
+B26-0440,2026-09-19,Evening,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.23,8915,360,363.0,34.6,4200,47,Pass
+B26-0996,2026-01-25,evening,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.47,4617,400,399.4,29.0,3900,70,Pass
+B26-0113,2026-01-23,Evening,Line 2,Hair Styling Gel,Gel,Ahmed Ali,6.43,15270,300,298.3,26.9,1650,28,Fail
+B26-0640,16/04/2026,Night,Line 2,Hair Styling Gel,Gel,Youssef Nabil,6.55,17282,300,298.7,27.8,2400,26,Pass
+B26-0237,14/10/2026,Evening,Line 2,Argan Shampoo,Shampoo,Mona Hassan,6.0,4011,400,397.4,29.6,3900,54,Fail
+B26-0153,2026-07-11,Evening,Line 1,Moisturizing Cream,Cream,Ahmed Ali,6.0,25316,200,200.5,38.7,2150,28,Pass
+B26-0348,25 Oct 2026,Night,Ln-2,Hair Styling Gel,Gel,Sara Adel,N/A,18454,300,299.5,29.4,3900,32,Pass
+B26-0377,18 Sep 2026,Night,Line 2,Moisturizing Cream,Cream,Youssef Nabil,6.09,21231,200,199.5,39.1,2300,40,Fail
+B26-0702,04/11/2026,Night,Line 2,Hair Styling Gel,Gel,Ahmed Ali,6.48,16124,300,302.8,null,4250,23,Pass
+B26-0523,2026-10-15,Evening,Line 1,Hair Styling Gel,Gel,Sara Adel,6.61,19247,300,292.7,26.3,2050,25,Pass
+B26-0141,21 Feb 2026,Night,Line 2,Coffee Body Scrub,Scrub,MONA HASSAN,5.53,29873 cP,250,249.7,30.2,3650,61,Pass
+B26-0724,20/03/2026,Evening,Line 1,Argan Shampoo,Shampoo,MONA HASSAN,5.65,4328,400,396.5,31.9,4300,83,Pass
+B26-0793,26 Nov 2026,Morning,Line 3,Hair Styling Gel,Gel,Omar Said   ,6.66,18477,300,300.3,28.7,3800,57,Pass
+B26-0241,13/06/2026,Evening,Line 2,Moisturizing Cream,Creem,Ahmed Ali,5.91,27605,200,196.9,40.1,3050,30,Pass
+B26-0792,2026-01-13,Evening,Line 3,Moisturizing Cream,Cream,Youssef Nabil,6.09,25546,200,201.6 g,39.1,2000,16,Pass
+B26-0316,2026-01-06,Night,Line 1,Moisturizing Cream,Cream,Ahmed Ali,5.57,24873,200,201.8 g,41.1,2150,29,Pass
+B26-0892,2026-11-13,Evening,Line 1,Moisturizing Cream,Cream,Ahmed Ali,5.76,25348 cP,200,199.3,41.7,3400,41,Pass
+B26-0633,15/06/2026,Morning,Line 1,Hair Styling Gel,Gel,Mona Hassan,6.79,16304,300,298.8,26.8,3800,66,PASS
+B26-0247,29/10/2026,Morning,Line 3,Moisturizing Cream,Cream,Mona  Hassan,5.95,24068,200,202.8,40.0,3350,3,Pass
+B26-0477,2026-01-26,Morning,Ln-2,Coffee Body Scrub,Scrub,Ahmed Ali,5.6,32133,250,256.2,33.5,2800,15,Pass
+B26-0772,2026-02-19,Evening,Line 2,Moisturizing Cream,Cream,Sara Adel,6.04,23666,200,198.3,41.7,1550,8,Pass
+B26-0981,2026-03-04,Morning,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.82,30481,250,253.6,32.3,2450,31,Pass
+B26-0021,2026-05-08,Evening,Line 3,ARGAN SHAMPOO,Shampoo,Ahmed Ali,5.6,4864,400,401.9,30.7,4450,53,Pass
+B26-0562,2026-05-31,Morning,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.78,29862,250,250.8,34.2,3150,25,Pass
+B26-0010,2026-03-12,  Night,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,3.97,8725,360,N/A,35.7,2500,31,Pass
+B26-0756,05/02/2026,Evening,  Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.37,17604,300,303.4,28.6,3250,45,Pass
+B26-0649,2026-11-05,Evening,Line 1,Moisturizing Cream,Cream,Mona Hassan,6.62,23403,200,198.6,39.9,4400,65,FAIL
+B26-0090,2026-01-19,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,5.61,28183,200,204.4,39.7,4300,60,Pass
+B26-0444,2026-10-22,Evening,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.37,8547,360,352.7,34.5,4250,13,pass 
+B26-0624,2026-08-17,Evening,Line 2   ,Coffee Body Scrub,Scurb,Mona Hassan,5.96,N/A,250,249.1,31.8,4150,27,PASS
+B26-0502,2026-07-18,Morning,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.69,32978,250,246.5,33.9,3250,42,Pass
+B26-0367,2026-10-17,Evening,Line 2,Hair Styling Gel,gel,Sara Adel,"6,59",21104,300,303.0,26.7,2100,9,Fail
+B26-0657,2026-07-02,Morning,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.74,30376,250,250.1,33.1,3450,9,Pass
+B26-0293,31/01/2026,Night,Line 2,Moisturizing Cream,Cream,Sara Adel,6.12,24833,200,199.9,40.4,2950,49,Pass
+B26-0576,2026-11-27,  Evening,Line 3,Keratin Conditioner,Conditioner,-,4.28,8649,360,360.1,35.1,2150,18,Pass
+B26-0608,2026-02-28,Night,Line 1,Hair Styling Gel,Gel   ,Omar Said,6.36,16778,300,295.3,28.0,2800,5,Pass
+B26-0341,2026-05-10,Evening,LINE 3,Moisturizing Cream,Cream,Youssef Nabil,6.04,26454,200,196.7,39.7,2150,67,Hold
+B26-0915,25/11/2026,Evening,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,6.16,4380,400,400.6 g,30.7,3700,11,failed
+B26-0216,09/07/2026,Morning,Line 1,Moisturizing Cream,Cream,Youssef Nabil,null,27349,200,202.1,,1750,27,Pass
+B26-0707,2026-02-12,Morning,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.2,4746,400,397.0,32.2,4350,40,Pass
+B26-0143,16 Aug 2026,Evening,Line 1,Keratin Conditioner,Conditioner,Omar Said,3.92,8325,360,360.7,33.9,3000,26,Pass
+B26-0029,2026-02-05,Night,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,5.95,28612,250,253.1,34.4,3400,2,Pass
+B26-0699,2026-01-29,Evening,Ln-1,Coffee Body Scrub,Scrub,Ahmed Ali,5.79,27358,250,248.9,31.6,3100,54,Pass
+B26-0324,2026-08-14,Morning,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.96,28532,250,250.5,31.9,2100,28,Pass
+B26-0038,18 Jun 2026,Evening,Line 3,Moisturizing Cream,Cream,Youssef Nabil,5.6,24881,200,200.9,40.2,4750,35,passed
+B26-0598,19/05/2026,Morning,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.99,30324,250,251.5,31.8,2350,24,Pass
+B26-0526,12 Jun 2026,Night,Line 3,Hair Styling Gel,Gel,Sara Adel,6.53,17899,300,304.7,25.5,4650,18,Pass
+B26-0982,2026-04-23,Morning,Ln-2,Keratin Conditioner,Conditioner,Youssef Nabil,4.4,9836,360,363.3,35.8,2750,40,Pass
+B26-0217,22/04/2026,Night,Ln-1,Hair Styling Gel,Gel,Sara Adel,6.06,18328,300,295.5,31.3,1550,19,Pass
+B26-0821,2026-11-20,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.69,27017,250,254.5,31.6,3600,56,Pass
+B26-0467,2026-07-04,Evening,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.53,8183,360,360.4,35.7,4250,45,Pass
+B26-0223,2026-01-18,Morning,Line 1,Hair Styling Gel,Gel,Mona Hassan,6.55,17580 cP,300,300.5,27.6,1500,5,Pass
+B26-0988,2026-01-06,Night,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.62,29698,250,248.0,30.8,2950,30,Pass
+B26-0436,15/05/2026,Night   ,Ln-1,  Argan Shampoo,Shampoo,Sara Adel   ,5.28,4501,400,402.1,28.7,1950,7,Pass
+B26-0713,31 May 2026,Night,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,3.82,8495,360,360.5,35.1,4250,91,Pass
+B26-0682,2026-02-15,Night,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.21,9413,360,359.5 g,34.7,4050,36,Pass
+B26-0692,2026-10-12,Morning,Ln-1,Keratin Conditioner,Conditioner,Mona Hassan,4.17,9556,360,355.0,35.1,2450,25,Pass
+B26-0927,13 Feb 2026,Night,Line 3,Coffee Body Scrub,Scrub,Omar Said,6.04,28255,250,-,33.7,2650,28,Pass
+B26-0381,30/06/2026,Morning,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.23,4341,400,407.1,29.2,4900,48,Pass
+B26-0218,2026-11-06,Evening,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.34,8818,360,355.8,35.1,3300,54,Pass
+B26-0851,2026-06-04,Night,Line 1,argan shampoo,Shampoo,Mona Hassan,5.86,3583,400,405.4,29.9,4350,76,Fail
+B26-0643,2026-10-29,Evening,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.93,32884,250,254.4,33.8,3900,25,Pass
+B26-0420,15 Sep 2026,Morning,line 3,Hair Styling Gel,Gel,Sara Adel,6.42,18008,300,298.4,26.3,4950,14,Pass
+B26-0806,2026-11-06,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.03,25756,200,197.3,42.6,4400,28,Pass
+B26-0006,22 Nov 2026,Night,Line 3,Moisturizing Cream,Cream,Mona Hassan,5.96,25525,200,198.8,38.6,1950,34,PASS
+B26-0725,2026-06-24,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,5.97,26044,200,199.6,42.4,4150,30,Pass
+B26-0789,23/11/2026,Morning,Line 2,Moisturizing Cream,Cream,Sara Adel,6.26,23898,200,201.6 g,40.2,2750,23,Pass
+B26-0903,2026-02-01,Morning,Line 2,Moisturizing Cream,Cream,Ahmed Ali,5.68,24844,200,199.4,41.1,3250,62,Pass
+B26-0194,2026-03-31,Evening,Line 1,Argan Shampoo,Shampoo,Omar Said,5.45,3977,400,404.5 g,30.4,4000,45,Pass
+B26-0831,2026-02-12,Evening,Line 2,Moisturizing Cream,Cream,Sara Adel,6.03,21057,200,198.9,39.5,2600,30,Fail
+B26-0302,2026-01-16,EVENING,Line 2,Moisturizing Cream,Cream,Mona Hassan,6.16,23632,200,201.7,38.0,3250,67,Pass
+B26-0462,25/05/2026,Morning,Line 2,Argan Shampoo,Shampoo,Mona Hassan,null,4439,400,407.6,29.8,2450,20,Pass
+B26-0589,2026-03-26,Evening,Ln-1,Hair Styling Gel,Gel,Ahmed Ali,6.04,19080,300,301.6 g,28.2,3900,,Fail
+B26-0009,26/11/2026,Night,Line 2,Moisturizing Cream,Cream   ,Omar Said,5.83,25351,200,200.1 g,41.9,3150,37,Pass
+B26-0757,2026-06-12,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.9,15975,300,293.4,24.9,4350,47,passed
+B26-0122,2026-02-16,Evening,Line 3,Argan Shampoo,Shampoo,Omar Said,5.29,4494,400,396.7,28.8,3850,54,Pass
+B26-0513,22/09/2026,Morning,Line 2,Moisturizing Cream,Cream,Omar  Said,6.05,20534,200,201.0,41.5,3400,42,Fail
+B26-0024,2026-09-07,Morning,Line 3,Hair Styling Gel   ,Gel,Omar Said,6.88,18595,300,302.5,29.9,4950,53,Pass
+B26-0312,21/02/2026,Night,Line 2,Hair Styling Gel,Gel,Omar Said,6.07,17424,300,302.7,30.4,4250,45,Pass
+B26-0674,2026-01-28,Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.76,4297 cP,400,392.1,30.1,3450,63,Pass
+B26-0760,2026-07-12,Morning,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.69,-,250,247.5,33.1,1550,30,Pass
+B26-0884,03/08/2026,Evening,Ln-2,Hair Styling Gel,Gel,Sara Adel,6.62,17785,300,297.8,30.7,4700,52,Pass
+B26-0394,18/04/2026,Morning,L3,Argan Shampoo,Shampoo,Sara Adel,5.98,4239,400,392.7,31.0,2150,17,Fail
+B26-0949,08/01/2026,Morning,Line 2,Argan Shampoo,Shampoo,Mona Hassan,5.78,4997,400,387.9,28.8,2050,13,Fail
+B26-0751,2026-11-02,  Night,Ln-2,keratin conditioner,Conditioner,-,3.98,8622,360,360.1,33.5,2200,25,pass 
+B26-0005,2026-07-05,Morning,Line 2,Hair Styling Gel,Gel,Omar Said,6.2,17080,300,302.5,28.3,3350,72,Pass
+B26-0693,2026-08-29,night,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.48,4991,400,385.5,31.9,4650,76,Fail
+B26-0566,11 Sep 2026,Morning,Line 3,Keratin Conditioner,Conditioner,Omar Said,4.05,9011,360,355.5,33.4,2550,43,Pass
+B26-0695,2026-05-20,Evening,Line 1,Hair Styling Gel,  Gel,Mona Hassan,6.2,17280,300,303.0,33.1,1500,8,passed
+B26-0854,2026-10-22,Night,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,4.05,9087,360,354.2,34.1,3900,31,Pass
+B26-0631,2026-05-13,Evening,Line 2,Argan Shampoo,Shampoo,Omar Said   ,5.54,4593,400,395.8,32.8,2350,25,P
+B26-0929,2026-03-17,Evening,Line 3,Keratin Conditioner,Conditioner,Omar Said,4.11,,360,358.6,32.4,4550,59,Pass
+B26-0167,2026-06-08,Evening,Line 3,Argan Shampoo,shampoo,Ahmed Ali,"5,22",4798,400,395.1,30.2,4100,52,Pass
+B26-0327,2026-03-03,Evening,Ln-1,Keratin Conditioner,Conditioner,Sara Adel,4.43,8784,360,362.5,34.7,2850,36,Pass
+B26-0484,2026-11-02,Morning,Line 2,Coffee Body Scrub,Scrub,null,5.74,31125,250,250.2,,2900,33,Pass
+B26-0833,09 Sep 2026,Night,Line 1,COFFEE BODY SCRUB,Scrub,Sara Adel,5.61,31228,250,246.1,33.5,3950,19,Pass
+B26-0152,04/02/2026,Evening,  Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,-,32520,250,248.9 g,32.4,1600,9,Pass
+B26-0267,01/10/2026,Night,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,N/A,4995,400,402.5,28.4,3550,50,Fail
+B26-0514,28/01/2026,Night,Line  3,  Hair Styling Gel,Jel,Ahmed Ali,6.32,16995,300,292.8,-,2050,27,pass 
+B26-0181,25/07/2026,Night,Line 1,Hair Styling Gel,Gel,Omar Said,6.43,17999,300,302.1,29.0,4500,41,Pass
+B26-0210,2026-02-04,Morning,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.26,9132,360,360.7,33.1,1800,13,Pass
+B26-0280,2026-11-18,Night,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.81,29165,250,245.0,30.7,4900,70,PASS
+B26-0948,21 Jan 2026,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,6.04,27334,200,197.4 g,39.2,1950,27,Pass
+B26-0110,2026-06-18,Morning,Line 3,Keratin Conditioner,Conditioner,Omar Said,4.36,9169,360,352.5,34.0,2400,23,Pass
+B26-0425,23 Jul 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.81,27832,250,250.7,30.3,3850,25,P
+B26-0710,14/02/2026,Morning,Line 1,Coffee Body Scrub,Scrub,Sara Adel,6.18,30248,250,250.4,32.2,2700,33,Pass
+B26-0688,20 Jun 2026,Morning,Line 2,Argan Shampoo,Shampoo,Youssef Nabil,5.33,4822,400,397.7,28.8,1750,30,passed
+B26-0696,2026-02-18,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,5.95,25305,200,199.6,39.1,4000,20,Pass
+B26-0486,12 May 2026,Night,Line 2,Keratin Conditioner,Conditioner,SARA ADEL,4.29,9103,360,358.2,,1950,36,Pass
+B26-0043,31/03/2026,Night,Line 3,Moisturizing Cream,Cream,Omar Said,5.86,24017,200,199.9,40.0,3300,46,Pass
+B26-0084,06 Sep 2026,Evening   ,Line 3,Moisturizing Cream,Cream,Ahmed Ali,5.85,28402,200,204.5,39.1,2500,24,Fail
+B26-0413,26/06/2026,Night,line 3,Coffee Body Scrub,Scrub,Omar Said,5.55,30198,250,247.2,30.9,2350,20,Pass
+B26-0812,2026-06-17,Night,Line 2,keratin conditioner,Conditioner,Mona Hassan,4.03,8662,360,355.8,34.4,3050,38,Pass
+B26-0660,2026-09-15,Morning,Line 2,Moisturizing Cream,Cream,Ahmed Ali,5.91,25977,200,-200,40.6,4250,66,Pass
+B26-0933,2026-01-02,Evening,Line 2,Coffee Body Scrub,Scrub,Mona Hassan,5.92,33919,250,247.8,33.3,2350,31,Fail
+B26-0807,2026-05-28,Morning,Line 2,Argan Shampoo,Shampoo,Mona Hassan,N/A,,400,394.7,32.4,3400,16,Pass
+B26-0655,22 Mar 2026,Morning,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.28,17947,300,290.4,28.1,3750,46,Fail
+B26-0516,2026-05-09,Morning,Line 1,Argan Shampoo,Shampoo,Sara Adel,5.54,4295,400,406.2,29.8,2250,20,Pass
+B26-0058,2026-11-15,Evening,Line  3,Argan Shampoo,Shampoo,Omar Said,5.19,4594,400,402.0,29.1,2850,18,Pass
+B26-0489,2026-11-21,Night,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.54,4195,400,399.5,30.4,4950,39,Pass
+B26-0916,10/03/2026,Evening,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.36,27578,250,252.2,31.8,1550,20,Pass
+B26-0540,2026-02-22,Night,Line 1,Hair Styling Gel   ,Gel,Mona Hassan,6.64,18315,300,303.2,27.7,3300,47,Pass
+B26-0666,02 Feb 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,6.07,,250,245.7,31.9,2500,40,Pass
+B26-0185,29 Mar 2026,Morning,Ln-1,Moisturizing Cream,Cream,Ahmed Ali,5.65,24575,200,200.4,38.6,3050,72,Hold
+B26-0844,2026-02-19,Evening,Line 2,Argan Shampoo,Shampoo,Omar Said,5.64,4635,400,408.3,28.7,3200,52,Pass
+B26-0125,23 Apr 2026,EVENING,Line 2,Argan Shampoo,Shampoo,Ahmed Ali,"5,26",4760,400,404.1,30.1,2850,36,Pass
+B26-0344,13 May 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.52,31783,250,248.3,31.8,2700,14,Pass
+B26-0072,23/10/2026,Morning,Line 1,Argan Shampoo,Shampoo,Ahmed Ali,5.41,4428,400,398.8,31.1,3400,58,Pass
+B26-0253,24/11/2026,Night,Line 3,Hair Styling Gel,Gel,Omar Said,6.42,19152,300,298.6,28.5,3750,59,Pass
+B26-0758,2026-11-03,MORNING,Line 1,Moisturizing Cream,Cream,Mona Hassan,"6,32",23165,200,204.7,42.3,4500,91,Pass
+B26-0794,04 Jun 2026,Night,Line 3,Coffee Body Scrub,Scrub,N/A,5.84,29891,250,244.9,32.6,2350,21,Pass
+B26-0301,07/03/2026,Evening,Line 3,Moisturizing Cream,Cream,Sara Adel,6.36,26853,200,200.4,39.3,4450,101,Hold
+B26-0105,2026-06-04,Night,Line 1,Moisturizing Cream   ,Cream,Sara Adel,5.94,24297,200,200.6,40.1,4650,68,Pass
+B26-0818,2026-04-17,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.47,19157,300,298.6,27.0,2150,-,Pass
+B26-0406,2026-05-15,Night,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.13,8908,360,354.0,null,4700,7,P
+B26-0448,2026-10-22,Night,Line 3,Hair Styling Gel,Gel,Sara Adel,6.51,17077,300,296.4,29.2,3550,N/A,PASS
+B26-0683,2026-03-18,Evening,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.98,31067,250,251.4,31.8,4850,8,Pass
+B26-0109,2026-01-11,Morning,L3,Hair Styling Gel,Gel,Mona Hassan,6.69,18354,300,306.3,27.8,2800,55,Pass
+B26-0067,2026-05-05,Evening,  Line 3,Moisturizing Cream,Cream,Sara Adel,5.9,,200,197.1,40.3,4200,76,Pass
+B26-0487,2026-09-07,Evening,Line 1,Keratin Conditioner,conditioner,  Ahmed Ali,4.35,8143,360,351.6,33.5,3400,70,Pass
+B26-0064,2026-08-26,Morning,LINE 2,Keratin Conditioner,Conditioner,Mona Hassan,4.35,8152,360,357.3,34.1,3550,60,Pass
+B26-0154,07/10/2026,Night,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.44,N/A,250,253.7,33.1,4550,24,Pass
+B26-0545,20 Jul 2026,Evening,Line 1,Coffee Body Scrub,Scrub,Omar Said,6.0,34283,250,247.1,34.6,3550,38,F
+B26-0574,24 Nov 2026,Evening,Line 1,Argan Shampoo,Shampoo,Ahmed Ali   ,5.29,3513,400,404.5,30.3,3550,15,Fail
+B26-0834,2026-03-05,Night,Line 2,Argan Shampoo,Shampoo,Youssef Nabil,5.52,4195,400,404.1,30.6,3100,52,Pass
+B26-0263,2026-10-21,Evening,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.75,34124,250,254.5,31.8,2100,36,Fail
+B26-0705,07 Aug 2026,Evening,Line 3,Hair Styling Gel   ,Gel,Youssef Nabil,6.48,18378,300,301.0,28.2,2150,14,Pass
+B26-0926,28/03/2026,Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,5.84,26245,200,199.9,41.2,1950,21,P
+B26-0431,2026-02-14,Morning,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.58,8978,360,357.4,36.2,2750,10,P
+B26-0556,2026-03-10,Morning,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.03,9908,360,-,36.9,4250,85,Pass
+B26-0542,2026-07-20,Night,Line 2,Moisturizing Cream,Cream,Omar Said,5.96,26016,200,202.9,37.6,4350,29,Pass
+B26-0169,2026-03-05,Evening,Line 1,Argan Shampoo,Shampoo,  Omar Said,5.31,4469,400,405.9,33.0,2900,15,Pass
+B26-0298,22/07/2026,Evening,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,6.22,26853,250,249.6,31.7,1650,44,Hold
+B26-0002,16/09/2026,Morning,Line 2,Keratin Conditioner,Conditionor,Youssef Nabil,4.32,8351,360,356.7,34.5,4150,18,Pass
+B26-0075,2026-05-03,Night,Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.24,9220,360,364.7,35.0,4500,49,Pass
+B26-0446,2026-10-18,evening,Ln-3,Hair Styling Gel,GEL,Ahmed Ali,6.46,18549,300,300.5,28.5,3100,46,Pass
+B26-0813,23/05/2026,Morning,Line 1,Moisturizing Cream,Cream,Ahmed Ali,6.07,24101,200,201.1,40.1,3350,59,passed
+B26-0506,2026-03-16,Evening,Line 2,Coffee Body Scrub,Scrub,Omar Said,6.06,29486,250,244.9,33.1,4100,34,pass 
+B26-0638,2026-03-08,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.1,9657,360,359.5,35.1,1600,15,Pass
+B26-0635,2026-04-07,Morning,Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.28,8226,360,356.1,31.6,4900,49,Pass
+B26-0403,2026-05-26,Night,Line 2,Argan Shampoo,Shampoo,Omar Said   ,5.15,4038,400,397.8,31.5,3450,37,Pass
+B26-0503,2026-03-12,Evening,Line 2,Moisturizing Cream,Cream,Youssef Nabil,6.18,25900,200,203.2,39.5,2950,18,Pass
+B26-0501,2026-06-20,night,Line 2,Coffee Body Scrub,Scurb,Ahmed Ali,"5,44",30219,250,254.5,32.3,3750,35,Pass
+B26-0604,24 Aug 2026,Night,Line 2,Keratin Conditioner,Conditioner,,4.12,9655,360,N/A,36.6,2350,30,Pass
+B26-0189,2026-05-28,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.71,26913,250,246.6,32.1,3250,34,P
+B26-0278,2026-09-28,  Night,Line 2,Argan Shampoo,Shampoo,Omar Said,5.5,4537 cP,400,399.5,29.2,3950,60,Pass
+B26-0053,2026-06-30,Night,Line 1,Argan Shampoo,Shampoo,Sara Adel,5.43,4798,400,407.1,28.2,4900,58,Pass
+B26-0881,2026-09-08,Morning,Line 2,Hair Styling Gel,Gel,Sara Adel,6.67,18659,300,297.4,27.5,3200,11,Pass
+B26-0019,2026-03-09,Morning,Line 3,Hair Styling Gel,Gel,Sara Adel,6.42,15429,300,297.6,27.5,4500,59,F
+B26-0082,2026-02-15,Morning,Line 3,Moisturizing Cream,Cream,Youssef Nabil,5.83,24390,200,201.9,41.5,4750,52,pass 
+B26-0723,15/10/2026,Evening,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.6,4538,400,393.3,27.8,3800,54,Pass
+B26-0057,2026-01-10,Morning,Line 1,Moisturizing Cream,Cream,Mona Hassan,6.0,24427,200,201.6,39.7,1900,25,Pass
+B26-0532,2026-10-12,Morning,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.77,28601,250,249.5,30.9,3750,14,Pass
+B26-0118,2026-10-12,Evening,Line 3,Keratin Conditioner,Conditioner,Sara Adel,4.25,10467,360,364.0,32.9,4100,37,Fail
+B26-0026,2026-03-03,Evening,Line 3,Moisturizing Cream,Cream,Youssef Nabil,6.07,27121,200,198.9,39.6,2000,22,Pass
+B26-0055,15 Nov 2026,Evening,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,3.73,8707,360,354.7,33.8,2000,20,Fail
+B26-0946,2026-03-24,Morning,Line 3,Coffee Body Scrub,Scrub,N/A,5.86,31358,250,252.7,32.5,2950,31,Pass
+B26-0235,2026-06-07,Evening,Line 1,Argan Shampoo,Shampoo,Ahmed Ali,5.15,4681,400,401.6,-,4250,25,Pass
+B26-0175,2026-02-24,NIGHT,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.4,19281,300,299.7,29.1,2100,49,Hold
+B26-0354,2026-06-22,Evening,Line 1,Hair Styling Gel,Gel,Mona Hassan,6.67,16244,300,302.2,31.3,4600,112,On Hold
+B26-0352,2026-06-14,Morning,Line 3,Argan Shampoo,Shampoo,Omar Said,5.54,4516,400,394.1,30.1,3050,36,pass 
+B26-0388,2026-03-21,Evening,Line 3,Moisturizing Cream,Cream,Youssef Nabil,6.21,28895,200,201.4,37.9,3400,24,Fail
+B26-0509,2026-07-18,Morning,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,4.08,9018,360,360.4,35.4,1550,35,Hold
+B26-0131,2026-04-12,night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.86,31072 cP,250,250.1,31.4,4650,26,Pass
+B26-0951,29/11/2026,Night,Line 3,Moisturizing Cream,Cream,Mona Hassan,6.46,23096 cP,200,202.7,39.7,3800,57,Fail
+B26-0380,2026-04-18,Night,Line 3,Keratin Conditioner,Conditioner,Omar Said,3.93,8628,360,357.5,null,2600,47,Pass
+B26-0459,2026-10-15,Night,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.85,25510,200,199.2,37.9,3900,48,Pass
+B26-0663,2026-06-03,Morning,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.25,18642,300,301.1,29.4,4750,4823,Pass
+B26-0874,07/11/2026,Morning,LINE 1,Coffee Body Scrub,Scrub,Mona  Hassan,5.9,28600,250,249.5,34.3,3000,52,Pass
+B26-0305,2026-10-06,Morning,Line 1,Moisturizing Cream,Cream,Omar Said,6.04,23424,200,198.1,39.5,3200,44,Pass
+B26-0259,2026-09-19,Night,Line 2,Hair Styling Gel,Gel   ,Youssef Nabil,6.58,18405,300,301.1,25.2,3800,14,Pass
+B26-0288,2026-06-14,Morning,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.04,9015,360,369.6,33.8,3850,78,Fail
+B26-0838,2026-07-15,Morning,Line 3,hair styling gel,Gel,Youssef Nabil,6.7,16242,300,297.0,28.1,2050,1,Pass
+B26-0458,2026-06-03,Night,Line 2,Moisturizing Cream,Cream,Mona Hassan,"6,21",26853,200,200.1,39.7,1500,23,Pass
+B26-0008,2026-07-25,Morning,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.41,29839,250,252.1,34.9,3500,29,Pass
+B26-0549,2026-02-09,Evening,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.18,8008,360,361.1,34.4,4450,48,Pass
+B26-0525,10/11/2026,Night,Line 2,Keratin  Conditioner,Conditioner,Sara Adel,4.47,9293,360,365.3,34.8,2050,9,passed
+B26-0989,2026-11-05,Night,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.84,31429,250,245.6,31.1,1950,10,Pass
+B26-0081,28/06/2026,Evening,Line 3,Moisturizing Cream,Cream,ahmed ali,5.84,25838,200,201.1,40.5,4100,43,pass 
+B26-0579,2026-10-04,Evening,Line 2,Argan Shampoo,Shampoo,Omar Said,5.53,4806,400,396.9,27.6,2250,-,Pass
+B26-0045,2026-11-21,Morning,Line 1,Hair Styling Gel,Gel,Mona Hassan,6.43,17619,300,302.5,27.7,3450,43,Pass
+B26-0139,14 Oct 2026,Night,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.52,32602,250,251.7,29.9,4850,88,Pass
+B26-0894,09/05/2026,Night,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.19,9094,360,364.3,34.5,2650,45,Pass
+B26-0966,2026-02-28,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.91,32082,250,248.5,30.7,2500,41,Pass
+B26-0151,22/10/2026,Night,Line 1,Hair Styling Gel,Gel,YOUSSEF NABIL,6.51,18700,300,295.5,28.9,3000,27,passed
+B26-0242,2026-04-13,Night   ,Line 1,Hair Styling Gel,Gel,Sara Adel,6.66,16675,300,297.5,27.2,4450,27,Pass
+B26-0023,2026-04-20,Evening,Line 2,Moisturizing Cream,cream,Sara Adel,6.31,22162,200,200.1,40.1,3950,44,P
+B26-0334,2026-11-06,Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,6.44,24311,200,198.8,-,4600,96,Pass
+B26-0215,2026-03-15,morning,Line 2,Coffee Body Scrub,Scrub,ahmed ali,"5,97",25623,250,242.7,30.5,4850,70,Fail
+B26-0213,01 Feb 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.52,29019,250,249.8,31.1,4200,44,P
+B26-0136,2026-08-13,Evening,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.19,9766,360,359.7,33.9,3300,29,Pass
+B26-0347,2026-04-25,Morning,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.79,28202,250,250.6,30.7,3150,22,Pass
+B26-0504,18/08/2026,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,N/A,28620,250,249.5,33.2,2750,N/A,Pass
+B26-0364,17/07/2026,Morning,Line 1,Coffee Body Scrub,Scrub,  Ahmed Ali,5.67,29116 cP,250,246.8 g,350,2550,43,Pass
+B26-0944,08/06/2026,evening,Line 2,Argan Shampoo,Shampoo,Omar Said,5.35,4795,400,400.2,29.7,2700,45,Pass
+B26-0511,2026-01-22,Morning,Line 3,Moisturizing Cream,Cream,Ahmed Ali,5.68,,200,199.6,38.5,4900,9,Pass
+B26-0198,13 Mar 2026,Evening,LINE 2,Keratin Conditioner,Conditioner,Omar Said,3.97,7538,360,361.4,36.5,4350,53,Fail
+B26-0965,2026-09-15,Night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.85,29016,250,238.8,32.0,4100,33,Fail
+B26-0386,2026-10-07,Morning,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.08,17939,300,297.6,27.8,4350,38,Pass
+B26-0079,2026-11-06,Evening,Line 3,  Coffee Body Scrub,Scrub,Ahmed Ali,5.8,30919,250,255.5,31.3,1600,31,PASS
+B26-0399,28/11/2026,Evening,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,5.42,33670,250,246.4,31.4,2250,41,P
+B26-0326,2026-06-03,Night,Line 3,Moisturizing Cream,Cream,Youssef Nabil,6.13,28322,200,202.5,39.6,4800,29,F
+B26-0832,2026-11-07,Morning,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.75,16873,300,300.4,27.8,2700,23,passed
+B26-0732,22 Nov 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.89,30267,250,250.6,32.6,3000,16,Pass
+B26-0389,2026-02-07,Night,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.84,28205,250,250.4,32.9,1900,24,Pass
+B26-0717,05/11/2026,NIGHT,Line 3,Coffee Body Scrub,Scrub,Omar Said,N/A,27350,250,243.9,32.6,3950,83,Pass
+B26-0251,2026-07-22,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,N/A,25440,200,201.0,41.9,3950,61,Pass
+B26-0785,2026-03-08,Morning,Line 3,Keratin Conditioner,Conditioner,Youssef  Nabil,4.24,8605,360,357.0,,4200,65,Pass
+B26-0126,2026-09-12,Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.13,4496,400,397.0,28.3,4700,81,Pass
+B26-0611,2026-07-20,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.65,4344,400,402.2,29.8,3250,46,P
+B26-0675,2026-10-01,Evening,Line 1,Argan Shampoo,SHAMPOO,Mona Hassan,5.79,4038,400,392.0,32.1,4000,88,Pass
+B26-0584,2026-04-19,Morning,Line 3,Argan Shampoo,Shampoo,Youssef Nabil,5.67,,400,393.3,27.8,4900,68,Pass
+B26-0583,13/09/2026,Night,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.39,29157,250,null,33.6,1700,16,failed
+B26-0219,2026-06-07,Morning,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.78,32511,250,248.6,-,4500,55,Pass
+B26-0296,2026-02-25,Evening,Line 1,Hair Styling Gel,Gel,Sara Adel,,18422,300,301.8,26.5,4900,64,Pass
+B26-0615,2026-07-10,Morning,Line 3,Moisturizing Cream,Cream,Youssef Nabil,6.37,24451,200,202.1,40.4,4400,82,Pass
+B26-0282,2026-08-12,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,-,29489,250,244.2,32.6,4250,54,pass 
+B26-0070,01 Oct 2026,Night,Line 2,Argan Shampoo,Shampoo,Ahmed Ali,5.34,4567,400,401.0,31.2,2300,30,Pass
+B26-0265,2026-11-18,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,null,31182,250,245.9,29.7,2050,10,Pass
+B26-0145,2026-01-27,Morning,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.52,26685,250,248.7,31.8,4800,4842,Pass
+B26-0759,2026-10-12,Night,Line 2,Moisturizing Cream   ,Creem,Ahmed Ali,"6,27",23331,200,200.2,38.1,1950,3,Pass
+B26-0202,2026-09-28,Night,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.67,null,200,199.1,39.5,5000,56,Pass
+B26-0494,28/03/2026,Evening,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.91,32897,250,249.7,33.6,2400,27,Pass
+B26-0882,2026-06-26,Evening,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,3.91,9327,360,null,35.5,4050,23,PASS
+B26-0775,2026-11-14,Night,Line 2,Moisturizing Cream,Cream,Omar Said,"5,85",25445,200,200.2,39.5,3450,23,Pass
+B26-0246,2026-08-09,Evening,Line 2,Coffee Body Scrub,Scrub,Sara Adel,6.06,30752,250,250.8,32.4,2900,58,Pass
+B26-0721,15 Oct 2026,Morning,Line 3,ARGAN SHAMPOO,Shampoo,Youssef Nabil,5.53,4740,400,397.6,31.2,1750,22,Pass
+B26-0398,2026-07-22,Night,Line 2,Moisturizing Cream,Cream,Mona Hassan,5.82,25191,200,199.5,40.6,4000,59,Pass
+B26-0522,2026-06-19,Night,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,5.9,30584,250,249.5,31.2,3300,44,Pass
+B26-0379,2026-07-31,Night,Line 3,Keratin Conditioner,Conditioner,null,3.83,8210,360,351.7,34.8,5000,85,Pass
+B26-0716,12 Aug 2026,Night,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.93,26430,200,200.3,40.5,2950,48,Pass
+B26-0954,2026-02-07,Night,Line 3,Moisturizing Cream,Cream,Sara Adel,6.09,25600,200,204.8,39.3,4450,35,Pass
+B26-0123,2026-11-02,Evening,LINE 3,Hair Styling Gel,Gel,Sara Adel,6.56,N/A,300,302.7,29.7,2000,21,Pass
+B26-0701,08/06/2026,Evening,Line 2,Moisturizing Cream,Cream,Omar Said,6.25,23646,200,199.3,40.5,3850,23,Pass
+B26-0188,26/11/2026,Night,Line 2,Coffee Body Scrub,Scrub,Mona Hassan,5.73,30544,250,247.8,28.3,3250,43,Pass
+B26-0955,2026-02-13,Evening,Line 2,Argan Shampoo,Shampoo,Youssef Nabil,5.54,4636,400,404.7,29.6,4250,56,PASS
+B26-0345,2026-11-23,Morning,Line 2,Hair Styling Gel,gel,Ahmed Ali,6.6,15322,300,298.0,26.4,2550,44,Fail
+B26-0438,2026-04-28,Morning,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.2,9139,360,363.1 g,34.4,2150,21,Pass
+B26-0060,23/07/2026,Morning,Line 3,Moisturizing Cream,Cream,Omar Said,5.98,26085,200,199.4,37.6,3050,20,Pass
+B26-0571,2026-10-08,Morning,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.83,30018,250,252.8,32.6,4850,79,Pass
+B26-0817,2026-02-19,Evening,Line 3,Keratin Conditioner,Conditioner,mona hassan,4.32,7864,360,361.3,35.8,4150,11,Pass
+B26-0771,2026-02-01,Morning,Line 2,Keratin Conditioner,CONDITIONER,Sara Adel,,8668,360,358.1,37.0,1900,25,Pass
+B26-0835,2026-11-22,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,"5,87",22497,200,196.8,37.2,3050,36,Pass
+B26-0568,31/08/2026,Evening,Line 3,Moisturizing Cream,Cream,Omar Said,6.35,24829,200,202.9,38.9,4350,59,Pass
+B26-0422,06/08/2026,Night,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.29,4739,400,404.1,30.3,3300,72,Pass
+B26-0850,2026-11-07,Morning,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.76,30394,250,251.6,30.1,4700,52,Pass
+B26-0456,2026-09-26,Morning,Line 2,Moisturizing Cream,Cream,Omar Said,-,23619,200,197.7,41.4,2950,26,Pass
+B26-0052,2026-10-05,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.48,29264,250,250.2,32.7,1600,12,Pass
+B26-0664,2026-10-23,Night,Line 3,Keratin Conditioner,conditioner,Youssef Nabil,4.31,8073,360,360.0,36.6,3200,4,Pass
+B26-0266,17 Jun 2026,Night,Line 3,Moisturizing Cream,Cream,Omar Said,6.21,21929,200,197.6 g,40.4,4400,44,Pass
+B26-0162,21/10/2026,Morning,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.3,4695,400,403.5,N/A,2200,34,Pass
+B26-0471,2026-07-03,Night,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.97,N/A,200,203.6,40.6,3350,21,Pass
+B26-0056,14/07/2026,Evening,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.71,28919,250,252.9,30.4,3250,67,Pass
+,,,,,,,,,,,,,,
+B26-0551,22 Apr 2026,Evening,Line 3,Argan Shampoo,Shampoo,null,5.69,3899,400,405.6,28.8,1500,18,Fail
+B26-0427,2026-06-23,Morning,line 1,Moisturizing Cream,Cream,Sara Adel,6.1,22707,200,199.7,-,3950,49,Pass
+B26-0378,2026-08-03,Evening,Line 2,Moisturizing Cream,Creem,Mona Hassan,6.2,28861,200,199.3,40.1,3650,29,Fail
+B26-0419,2026-02-25,Night,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.47,9079,360,365.5,33.8,2450,23,Pass
+B26-0020,2026-08-05,Morning,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.67,26443,250,253.2 g,34.1,2100,30,P
+B26-0382,2026-07-15,Evening,Line 3,Argan Shampoo,shampoo,Omar Said,5.92,4786,400,405.7,30.8,2500,49,P
+B26-0890,05/08/2026,Night,Line 1,Argan Shampoo,Shampoo,Omar Said,5.69,4307,400,400.1,31.3,3050,33,Pass
+B26-0939,2026-08-21,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,5.61,23901,200,202.5,39.1,2950,27,Pass
+B26-0063,2026-11-12,Morning,Line 2   ,Coffee Body Scrub,Scrub,Sara Adel,5.9,27562,250,246.8,32.2,3200,33,Pass
+B26-0667,27 Jul 2026,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.21,9358,360,0,35.5,3450,19,Pass
+B26-0226,19 Feb 2026,Evening,Line 2,Argan Shampoo,Shampoo,Ahmed Ali,5.54,4268,400,399.5,29.2,3750,35,Pass
+B26-0681,25/05/2026,Night,  Line 3,Coffee Body Scrub,Scrub,YOUSSEF NABIL,5.87,,250,252.5,34.8,2900,37,Pass
+B26-0611,2026-07-20,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.65,4344,400,402.2,29.8,3250,46,P
+B26-0322,03 Sep 2026,Evening,line 1,Hair Styling Gel,Gel,Omar Said,6.67,18089,300,300.8,28.6,2000,31,Pass
+B26-0900,15 May 2026,Night,Line 3,Argan Shampoo,Shampoo,Youssef Nabil,5.26,4737,400,399.9,30.4,2150,19,Pass
+B26-0080,29 Aug 2026,NIGHT,Line 2,Keratin Conditioner,Conditionor,Ahmed  Ali,4.2,8324,360,359.4,34.1,4250,122,Hold
+B26-0647,15 Mar 2026,Evening,Line 1,Argan  Shampoo,shampoo,Youssef Nabil,5.23,4797,400,407.8,29.7,2550,62,Hold
+B26-0876,29/11/2026,Night,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.77,26454,200,198.6,41.0,4200,58,Pass
+,,,,,,,,,,,,,,
+B26-0112,2026-09-27,Evening,Line 3,Moisturizing Cream,Cream,Mona Hassan,5.98,25479,200,200.6,null,2150,29,Pass
+B26-0479,06/02/2026,Morning,Line 1,Argan Shampoo,Shampoo   ,Youssef Nabil,5.54,4390,400,401.2,31.8,2100,23,Pass
+B26-0968,30/07/2026,Night,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.49,19668 cP,300,303.6,26.7,4300,32,Pass
+B26-0959,2026-09-26,Morning,Line 1,Moisturizing Cream,Cream,Omar Said,6.1,28606 cP,200,200.3,40.5,4200,31,Fail
+B26-0853,23 Apr 2026,Evening,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.74,26948,250,254.3,31.3,2350,42,Pass
+B26-0836,2026-05-14,Morning,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,4.26,7806,360,353.6,35.7,2500,37,Fail
+B26-0089,2026-05-03,Evening,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,4.06,8799,360,360.2,34.6,4500,42,Pass
+B26-0904,2026-01-21,Night,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.08,9925,360,360.0,34.5,3250,50,P
+B26-0335,2026-03-23,Morning,Line 1,Hair Styling Gel,Gel,  Ahmed Ali,6.82,18793,300,294.9 g,29.5,4850,null,PASS
+B26-0289,25/04/2026,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.41,7324,360,361.6,34.8,4450,78,Fail
+B26-0291,11/04/2026,Night,Line 3,Moisturizing Cream,Cream,Ahmed Ali,5.97,22812,200,200.4,39.2,4100,74,Pass
+B26-0632,29/05/2026,Morning,Line 3,Argan Shampoo,  Shampoo,Mona Hassan,5.56,4383,400,406.6,30.9,2650,35,Pass
+B26-0157,2026-07-24,Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,5.98,21290,200,195.1 g,42.6,4650,47,Fail
+B26-0518,25 Mar 2026,Night,Line  2,Keratin Conditioner,Conditioner,Omar Said,4.35,9268,360,358.0,34.6,3450,23,Pass
+B26-0168,2026-08-27,Morning,Ln-2,Moisturizing Cream,Cream,Youssef Nabil,5.92,24316 cP,200,198.0,41.9,2650,15,Pass
+B26-0003,04/01/2026,Morning,Line 2,Coffee Body Scrub,Scrub,  Ahmed Ali,5.81,28763,250,247.9,32.6,2850,46,Pass
+B26-0007,2026-05-06,Morning,Line 1,Hair Styling Gel,Gel,Ahmed Ali,6.61,19053,300,305.1 g,27.9,2900,23,Pass
+B26-0271,16 Feb 2026,Morning,Line 3,Moisturizing Cream,Cream,Omar Said,-,24921,200,198.7,40.1,2900,19,Pass
+B26-0809,22/03/2026,Night,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.15,-,360,357.5,38.2,2850,46,Pass
+B26-0087,05/02/2026,Night,Line 2,KERATIN CONDITIONER,Conditioner,Youssef Nabil,4.14,10097,360,-200,36.8,4700,56,PASS
+B26-0343,18/03/2026,Night,Line 1,Keratin Conditioner,CONDITIONER,Sara Adel,4.04,8949,360,368.0,36.0,4050,32,Pass
+B26-0192,2026-11-23,Morning,Line 3,Keratin Conditioner,  Conditioner,Mona Hassan,4.01,9031,360,362.0,34.2,2350,39,Pass
+B26-0031,2026-05-25,Morning,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.52,27955,250,251.2,34.0,3150,25,Pass
+B26-0776,2026-10-05,morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,null,18113,300,298.0,27.5,3850,62,Pass
+B26-0032,2026-01-23,Night,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.79,33605,250,250.1,31.2,4300,38,Pass
+B26-0311,2026-01-31,Evening,Line 3,Coffee Body Scrub,Scrub,Sara Adel,6.09,30383 cP,250,254.5,,4850,97,P
+B26-0011,2026-07-17,Night,Line 2,Argan Shampoo,Shampoo,Omar Said,4.96,5210,400,387.4,29.3,1550,16,Fail
+B26-0964,2026-06-28,Evening,line 1,Keratin Conditioner,Conditioner,Omar Said,"4,33",9102,360,362.7,33.4,3850,2,Pass
+B26-0269,22/08/2026,Evening,Line 1,Moisturizing Cream,Cream,Omar Said,6.55,25018,200,201.1,42.2,2300,34,Fail
+B26-0842,2026-11-17,Evening,Line 1,Moisturizing Cream,Cream,Omar Said,6.05,25718,200,199.4 g,39.6,2000,20,Pass
+B26-0703,20/09/2026,Night,Ln-3,Argan Shampoo,Shampoo,Ahmed Ali,5.37,4794,400,401.2,32.3,2450,42,Pass
+B26-0994,13/11/2026,Night,Line 3,Coffee Body Scrub,Scurb,Sara  Adel,6.4,31194,250,251.3,32.4,3550,33,Fail
+B26-0843,25/06/2026,Morning,Line 3,Argan Shampoo,Shampo,Youssef Nabil,5.66,4542,400,391.9,30.2,1550,30,P
+B26-0950,24 May 2026,Evening,Line 2,Argan Shampoo,Shampoo,Omar Said,5.5,4239,400,397.9,-,4400,67,Pass
+B26-0541,2026-06-09,Evening,Line 1,Argan Shampoo,Shampoo,Ahmed Ali,5.35,4312,400,397.6,30.3,4500,59,Pass
+B26-0180,07 Mar 2026,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,"5,59",4811,400,399.3,30.4,3800,28,P
+B26-0473,2026-08-19,morning,Line 3,Keratin Conditioner,Conditioner,Omar Said,4.15,9472,360,359.9,35.0,4700,45,Pass
+B26-0790,2026-10-20,Evening,Line 2,Moisturizing Cream,Cream,Youssef Nabil,"6,05",26852,200,203.9,40.0,2000,28,Pass
+B26-0206,2026-04-03,Evening,Line 2,Moisturizing Cream,Cream,Sara Adel,5.97,25354,200,195.9 g,42.1,4150,45,Pass
+B26-0134,2026-07-16,Night,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.42,16441,300,301.1,28.8,4350,7,Pass
+B26-0987,2026-04-03,Evening,Line 1,Argan Shampoo,Shampoo,Ahmed Ali,5.58,4189,400,401.4,31.0,2850,26,Pass
+B26-0047,2026-07-24,Night,Line 3,Moisturizing Cream,Cream,Sara Adel,6.01,27554,200,204.0,40.1,2150,2162,passed
+B26-0989,2026-11-05,Night,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.84,31429,250,245.6,31.1,1950,10,Pass
+B26-0434,15/08/2026,Night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.67,32641,250,249.2,32.3,4400,16,Pass
+B26-0428,2026-08-11,Evening,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.49,18837,300,301.5,26.6,3950,67,Pass
+B26-0684,2026-04-25,Night,  Line 2,Argan Shampoo,Shampoo,Sara Adel,5.7,4453,400,397.0,31.7,3300,17,Pass
+B26-0439,04 Jan 2026,Night,Line 2,Hair Styling Gel,Gel,Sara Adel,6.52,16432,300,304.0,28.5,3500,0,Pass
+B26-0160,08 Feb 2026,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.02,4347,400,395.7,27.5,2500,28,Fail
+B26-0485,11/10/2026,Evening,Line 3,Coffee Body Scrub,Scrub   ,Mona  Hassan,5.51,29806,250,248.8,31.7,4400,45,passed
+B26-0094,2026-01-15,Morning,Line 3,Coffee Body Scrub,Scrub,Sara Adel   ,5.46,33589,250,251.5,31.6,2400,40,Pass
+B26-0176,2026-06-17,Evening,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.37,9920,360,357.2,-,4750,70,Pass
+B26-0071,21/10/2026,Morning,Line 2,Argan Shampoo,Shampoo,Sara Adel,5.45,4851 cP,400,393.3,33.3,3100,53,Pass
+B26-0243,05/02/2026,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.96,26603,250,247.0,33.0,3400,42,Pass
+B26-0160,08 Feb 2026,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.02,4347,400,395.7,27.5,2500,28,Fail
+B26-0196,2026-05-20,Night,Line 1,Moisturizing Cream,Cream,Ahmed Ali,"5,98",25300,200,201.1,40.9,3100,51,Pass
+B26-0515,2026-10-27,Night,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.51,8629,360,362.9,36.2,4350,75,Pass
+B26-0738,08 Sep 2026,Night,Line 2,Moisturizing Cream,Cream,Mona Hassan,5.56,24791,200,N/A,40.9,4600,78,Pass
+B26-0848,2026-11-21,Morning,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.47,4438,400,401.1,30.5,4300,33,Pass
+B26-0736,04/07/2026,Morning,Line 2,Keratin Conditioner,Conditioner,Mona Hassan,4.18,8659,360,360.7,33.6,2050,29,Pass
+B26-0294,2026-10-25,Evening,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.34,4639,400,401.5,30.3,1850,18,Pass
+B26-0207,12/07/2026,Evening,Line 3,Moisturizing Cream,Cream,Mona Hassan,6.5,27181 cP,200,200.9,39.4,3700,87,Fail
+B26-0603,07 Jan 2026,Evening,Line 3,Hair  Styling  Gel,gel,Omar Said,6.42,16793,300,300.7,29.4,3000,32,pass 
+B26-0046,2026-11-09,Night,Ln-3,Moisturizing Cream,Cream,Sara Adel,6.14,25399,200,199.2,38.2,2700,42,Pass
+B26-0797,13/02/2026,Morning,Line 2,Coffee Body Scrub,Scrub,Mona Hassan,5.75,N/A,250,null,29.7,2800,8,passed
+B26-0396,18/07/2026,Night,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.73,23301,200,200.7,39.4,2250,37,Pass
+B26-0390,28/06/2026,Night,Line 3,Argan Shampoo,Shampoo,Sara Adel,"5,37",4539,400,403.3,29.3,2850,45,Pass
+B26-0254,2026-10-30,Evening,Line 3,HAIR STYLING GEL,Gel,Mona Hassan,6.25,18582,300,301.0,28.9,2650,39,Pass
+B26-0824,2026-03-19,Night,Line 2,Keratin Conditioner,Conditioner,Mona Hassan,4.15,8358,360,364.4,35.2,4300,86,Pass
+B26-0991,04 Nov 2026,Evening,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.1,9548,360,356.9,34.4,1500,23,Pass
+B26-0780,2026-09-04,Evening,  Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,-,8849,360,349.4,33.8,2800,53,Fail
+B26-0639,2026-02-25,Morning,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,4.52,9189,360,355.9 g,34.1,3100,49,Pass
+B26-0764,2026-04-27,Night,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.55,19492,300,296.0,27.6,1600,34,Pass
+B26-0706,2026-07-01,Morning,Line  1,Coffee Body Scrub,Scrub,Sara Adel,null,29973,250,251.2,31.3,4450,53,P
+B26-0100,12/03/2026,Morning,LINE 3,Coffee Body Scrub,Scrub,Omar Said,-,26855,250,245.3,31.2,4300,36,PASS
+B26-0376,29 Oct 2026,Night,  Line 2,Moisturizing Cream,Cream,Youssef Nabil,5.81,25905,200,199.6,38.2,1800,21,Pass
+B26-0083,2026-07-31,Night,Line 1,Moisturizing Cream,Cream,Omar Said,6.25,25706,200,198.0,38.8,4300,52,Pass
+B26-0374,13/03/2026,Morning,Line 1,Moisturizing Cream,Cream,Sara Adel,5.94,26257,200,196.4,39.0,2750,38,Pass
+B26-0212,2026-11-03,Morning,Line 2,Hair Styling Gel,Gel,Omar Said,6.49,-,300,293.4 g,28.3,4800,106,Hold
+B26-0863,2026-10-23,Night,line 1,Keratin Conditioner,Conditioner,Omar Said   ,4.42,9739,360,359.4,35.8,2850,37,Pass
+B26-0747,2026-05-06,Morning,  Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.4,N/A,360,358.4,34.7,4900,39,Pass
+B26-0826,16 Apr 2026,Night,Ln-2,Keratin Conditioner,Conditioner,Youssef Nabil,4.04,7669,360,N/A,34.4,2900,25,Fail
+B26-0037,2026-01-20,Morning,Line 1,Moisturizing Cream   ,Cream,Mona Hassan,N/A,24036,200,201.1,38.5,3450,56,Pass
+B26-0156,28/11/2026,Evening,Line 1,Argan  Shampoo,Shampoo,N/A,5.39,4607,400,404.2,30.6,3600,7,Pass
+B26-0405,2026-09-03,Evening,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil,5.6,30457,250,248.7,33.8,2600,27,Pass
+B26-0184,2026-08-31,Night,Ln-1,Hair Styling Gel,Gel,Youssef Nabil,6.3,17820,300,305.2,29.9,2950,32,Pass
+B26-0999,2026-06-30,Evening,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.08,4270,400,395.8,27.9,2800,31,Pass
+B26-0365,2026-02-23,Night,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,3.95,9423,360,362.1,32.9,2650,14,Pass
+B26-0460,20/05/2026,Morning,Line 1,Hair Styling Gel,Gel,Omar Said,6.59,17551,300,305.8,28.6,1900,13,Pass
+B26-0313,2026-10-15,Evening,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.02,7641,360,360.7,-,2600,15,Fail
+B26-0004,2026-06-26,Morning,  Line 3,Coffee Body Scrub,Scrub,Omar Said,5.75,26970,250,246.7,31.8,3900,22,Pass
+B26-0993,2026-06-27,Evening,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,"5,57",31569,250,248.4,33.9,4000,30,Pass
+B26-0543,12 Apr 2026,Night,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.72,26953,250,242.1,31.2,4450,44,Fail
+B26-0978,2026-07-05,Morning,Ln-2,Moisturizing Cream,Cream,Ahmed Ali,6.11,26019 cP,200,199.1,42.2,4100,70,passed
+B26-0652,2026-05-14,Evening,Line 1,Hair Styling Gel,Gel,Sara Adel,6.36,15786,300,298.3,27.7,1700,19,Pass
+B26-0393,2026-01-23,Night,Line 3,Moisturizing Cream,Cream,Ahmed Ali   ,5.91,27433,200,199.6,40.6,2100,38,Pass
+B26-0074,14/11/2026,Evening,Line 3,Hair Styling Gel,Jel,Ahmed Ali,6.4,20972,300,303.4,30.1,2850,48,Fail
+B26-0209,2026-08-24,Night,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.1,9416,360,366.4,34.1,2200,42,Pass
+B26-0261,13/08/2026,Evening,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.57,4382,400,401.2,29.0,3700,60,Pass
+B26-0623,2026-11-06,Evening,Line 2,Hair Styling Gel,Gel,Omar Said,6.43,17968,300,298.2,26.7,4200,36,Pass
+B26-0778,2026-09-01,Night,Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.34,8393,360,348.5,33.9,3600,33,Fail
+B26-0120,2026-10-21,Night,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.9,30331,250,253.1,29.6,1650,14,P
+B26-0788,2026-09-23,Evening,Line 2,Moisturizing Cream,Cream,Youssef Nabil,5.98,23496,200,200.5,38.4,4650,81,Pass
+B26-0727,2026-03-16,Morning,Line 2   ,Moisturizing Cream,Cream,Ahmed Ali,null,22239,200,199.1,39.9,3650,23,P
+B26-0597,27 Oct 2026,Evening,Line 3,Moisturizing Cream,Cream,Mona Hassan,5.54,25360,200,203.4,42.7,4400,62,Fail
+B26-0593,2026-04-23,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,"6,2",18394,300,300.3,28.5,2200,31,Pass
+B26-0769,09/05/2026,Morning,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,5.8,32378,250,255.5,31.3,3600,30,Pass
+B26-0704,28/08/2026,Night,Line 2,Coffee Body Scrub,Scrub,Mona Hassan,5.69,25771,250,252.5,31.2,2300,28,Fail
+B26-0529,2026-02-04,Night,Line 1   ,Coffee Body Scrub,Scrub,Mona Hassan,"5,71",32333,250,249.9,,3600,27,Pass
+B26-0339,2026-11-30,Morning,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali   ,-,30227,250,251.0,29.5,1550,14,Pass
+B26-0694,2026-09-10,Evening,Line 1,Moisturizing Cream,Cream,Mona Hassan,6.05,27122,200,202.5,40.8,2800,44,Pass
+B26-0897,11/09/2026,Evening,Line 1,Hair Styling Gel,Gel,Ahmed Ali,6.61,16102,300,297.2,30.3,4050,2,Pass
+B26-0669,11/01/2026,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.44,26269,200,199.2,41.2,1900,30,passed
+B26-0758,2026-11-03,MORNING,Line 1,Moisturizing Cream,Cream,Mona Hassan,"6,32",23165,200,204.7,42.3,4500,91,Pass
+B26-0626,2026-02-15,Night,Line 3,Moisturizing Cream,Creem,Mona Hassan,5.98,27495,200,200.1,39.9,4450,67,Pass
+B26-0508,03 Jul 2026,  Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.31,4981,400,404.0,31.9,4500,86,Pass
+B26-0918,16/04/2026,Morning,Line 2,Hair Styling Gel,Gel,MONA HASSAN,6.17,18362,300,297.7,27.8,4000,74,Pass
+B26-0307,2026-10-01,Evening,Line 2,Coffee Body Scrub,Scrub,N/A,6.0,25712,250,259.4,33.7,2900,0,Fail
+B26-0665,17 Oct 2026,Evening,Line 2,Moisturizing Cream,Cream,Sara Adel,5.99,24391,200,200.8,41.6,3000,49,Pass
+B26-0895,13/08/2026,Morning,Line 2,Moisturizing Cream,Cream,null,6.11,26390,200,197.9,40.6,2750,,Pass
+B26-0591,2026-11-24,Night,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.17,9683,360,360.2 g,35.9,1700,9,Pass
+B26-0828,31 Oct 2026,Night,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.42,7930,360,357.7,35.5,4200,74,Pass
+B26-0292,2026-01-01,Night,Ln-1,Coffee Body Scrub,Scrub,,5.84,30114,250,247.1,31.9,2800,21,pass 
+B26-0142,2026-04-03,Morning,Line 2,Keratin Conditioner,Conditionor,Omar Said,3.99,9529,360,353.5,35.3,4300,39,Pass
+B26-0627,2026-04-06,Night,Line 3,Keratin Conditioner,Conditioner,Sara Adel,4.29,8547,360,352.0,35.2,3400,48,P
+B26-0453,28/01/2026,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.72,18208,300,300.1,27.4,3150,32,Pass
+B26-0182,2026-06-13,Night,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.48,20011,300,309.4,27.9,3650,28,Fail
+B26-0700,2026-03-25,Morning,Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.71,8511,360,362.8,32.8,2450,5,Fail
+B26-0033,2026-01-05,Morning,Line 2,Hair Styling Gel,  Gel,Mona Hassan,6.9,19962,300,299.3,27.2,1700,,Pass
+B26-0076,30/04/2026,Evening,Line 1,  Argan Shampoo,Shampoo,null,N/A,4992,400,396.1,28.4,2750,18,Pass
+B26-0362,10/06/2026,Morning,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.82,29068,250,250.7,33.9,1550,5,Pass
+B26-0636,2026-03-01,Morning,Line 2,Argan Shampoo,Shampoo,Youssef Nabil,5.17,4799,400,390.1,28.7,3800,47,Pass
+B26-0178,2026-10-02,Evening,Line 2   ,Coffee Body Scrub,Scrub,Ahmed Ali,5.85,31000,250,250.1,32.8,3800,56,Pass
+B26-0612,31 May 2026,Evening,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.58,4087,400,403.6,31.5,4150,40,Pass
+B26-0602,2026-08-06,Evening,Line 1,Argan Shampoo,Shampoo,ahmed ali,5.53,4147,400,398.9,30.8,4350,13,Pass
+B26-0520,2026-05-02,Morning,Ln-3,Moisturizing Cream,Cream,Omar Said,72,25530,200,203.4,38.4,1500,20,Pass
+B26-0646,2026-07-08,Night,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.22,27745,200,207.9,39.3,4300,52,Fail
+B26-0962,19/03/2026,Evening,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,6.08,5084,400,393.2,28.7,4100,49,Fail
+B26-0720,2026-03-31,Morning,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,3.91,9628,360,351.9,35.5,4250,52,Pass
+B26-0088,2026-09-08,Evening,Line 2,Hair Styling Gel,Gel,Omar Said,6.52,18908,300,297.1,26.7,4950,61,Pass
+B26-0034,2026-06-07,Morning,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.25,-,400,408.4,30.4,3750,44,Pass
+B26-0224,2026-04-22,Night,Line 2,Argan Shampoo,SHAMPOO,Ahmed Ali,5.72,4195,400,399.8,28.4,4550,31,Pass
+B26-0973,2026-03-30,Evening,Line 3,Moisturizing Cream,Cream,Omar Said,5.84,25875,200,200.9,40.9,2300,11,Pass
+B26-0670,13/03/2026,Evening,Ln-2,Moisturizing Cream,Cream,Ahmed Ali,5.87,25199,200,203.1 g,N/A,4850,58,Pass
+B26-0531,18/11/2026,Night,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,3.77,9308,360,363.8,34.0,4100,55,Pass
+,,,,,,,,,,,,,,
+B26-0317,2026-08-13,Evening,Line 3,Moisturizing Cream,Cream,Mona Hassan,5.94,,200,202.1,38.8,3900,35,Fail
+B26-0796,23/07/2026,Evening,Line 3,Keratin Conditioner,Conditioner,Sara Adel,3.87,9141,360,366.9,35.3,5000,77,Pass
+B26-0028,2026-01-05,Night,Line 2,Argan Shampoo,Shampo,Mona Hassan,5.7,3405 cP,400,404.5,30.6,2850,34,Fail
+B26-0429,2026-11-02,Night,Line 2,Coffee Body Scrub,Scrub,Mona Hassan,6.15,31278,250,251.6,33.6,1550,21,Pass
+B26-0295,2026-05-30,Morning,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.19,9546,360,362.1,32.8,3550,36,pass 
+B26-0976,06 May 2026,Evening,Line 1,Hair Styling Gel,Gel,Mona Hassan,6.79,17661,300,293.5,27.2,1800,26,Pass
+B26-0239,12 Nov 2026,Evening,Line 2,Hair Styling Gel,Gel,Omar Said,6.54,18564 cP,300,297.0,31.4,3600,52,Pass
+B26-0565,09/07/2026,Morning,Line 1,Moisturizing Cream,Cream,Youssef Nabil,6.06,23727,200,199.2,38.4,4850,72,Pass
+B26-0750,02 Jun 2026,Morning,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.43,4286,400,402.7,28.9,3900,55,P
+B26-0430,2026-11-03,Morning,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.81,4013,400,399.5,28.3,3800,26,Pass
+B26-0823,2026-01-11,  Evening,Ln-2,Keratin Conditioner,Conditioner,Omar  Said,3.85,8103,360,357.4,37.3,3050,32,Pass
+B26-0497,2026-09-05,Morning,Line 2,hair styling gel,Gel,Mona Hassan,6.01,15254,300,298.2,25.9,3900,21,Fail
+B26-0781,2026-01-06,Evening,Line 1,Coffee  Body  Scrub,Scrub,Ahmed Ali,5.85,30231,250,251.9,32.8,2700,12,Pass
+B26-0179,2026-01-27,Night,Line 3,Moisturizing Cream,Cream,Youssef Nabil,5.87,24507,200,199.1,39.8,4700,28,Pass
+B26-0369,09/09/2026,Morning,Line 1,Argan Shampoo,Shampoo,Sara Adel,55,4755,400,399.0,31.8,5000,44,Pass
+B26-0117,10/06/2026,EVENING,Line 1,Moisturizing Cream,Cream,Omar Said,5.89,23540,200,203.1,42.8,1900,26,Pass
+B26-0310,05/11/2026,Morning,L2,KERATIN CONDITIONER,Conditioner,MONA HASSAN,4.16,9149,360,365.2,38.4,2750,33,pass 
+B26-0492,14/10/2026,Morning,Line 1,Moisturizing Cream,Cream,Ahmed Ali,6.14,25562,200,202.3,38.3,4850,44,Pass
+B26-0144,2026-08-14,Morning,Line 3,Hair Styling Gel,  Gel,Mona Hassan,N/A,17004,300,300.7,26.6,2500,40,Pass
+B26-0054,2026-05-20,Night,Line 1,Keratin Conditioner,Conditioner,  Sara Adel,3.92,8859,360,360.4,33.8,4050,74,Pass
+B26-0161,2026-01-18,Evening,Line 2,Moisturizing  Cream,Cream,Sara Adel,6.11,25914,200,198.6,null,1700,10,Pass
+B26-0275,2026-03-05,  Morning,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,4.02,8669,360,363.7,34.7,2350,28,Pass
+B26-0889,2026-08-18,Morning,Line 3,Hair Styling Gel,Gel,Omar Said,"6,82",17584,300,303.2 g,26.8,2900,41,Pass
+B26-0548,2026-06-24,Night,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.66,4625,400,407.1,26.2,3650,65,PASS
+B26-0610,30/05/2026,Morning,Line 2,Hair Styling Gel,Gel,Ahmed Ali,6.52,16847,300,301.0,N/A,1900,9,pass 
+B26-0402,29 May 2026,Evening,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.09,4386,400,396.8,30.6,3600,65,Pass
+B26-0601,17/06/2026,Evening,  Line 3,Keratin Conditioner,Conditionor,Youssef Nabil,4.06,9179,360,369.4,33.4,1500,16,Fail
+B26-0899,2026-01-05,Morning,Line 1,Hair Styling Gel,Gel,Omar Said,6.33,18417 cP,300,293.9,28.2,3050,18,Pass
+B26-0066,12/10/2026,Morning,Line 2,Moisturizing Cream,Cream,Mona Hassan,5.99,25137,200,196.3,38.9,1600,11,PASS
+B26-0297,2026-08-26,Morning,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.79,31056,250,252.5,33.9,1750,24,Pass
+B26-0276,2026-11-08,Morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.82,17346,300,308.4,-,3400,46,Fail
+B26-0558,2026-04-06,Evening,  Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.18,8931,360,360.2,32.6,4700,56,Pass
+B26-0830,13/07/2026,Evening,Line 1,Moisturizing Cream,Cream,Sara Adel,5.97,25932,200,4000,37.6,2450,28,Pass
+B26-0573,2026-02-14,Evening,Line 2,Argan Shampoo,Shampoo,Sara Adel,5.57,4369,400,394.3,27.3,2650,48,Pass
+B26-0424,24/02/2026,Night,Line 2,Coffee Body Scrub,Scrub,null,5.81,31717,250,253.6,31.9,4200,91,Pass
+B26-0441,2026-06-27,Morning,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.24,19188,300,null,31.7,4800,22,Pass
+B26-0599,29 Mar 2026,Morning,Line 1,Moisturizing Cream,Cream,Sara Adel,6.01,23769,200,199.6 g,40.8,2550,16,Pass
+B26-0906,2026-10-29,Morning,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.46,28008,250,249.5,31.4,3950,36,Pass
+B26-0355,10/01/2026,Night,L1,Moisturizing Cream,Cream,Sara Adel,6.05,27794,200,202.7,41.8,4700,67,pass 
+B26-0491,2026-06-22,Night,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.45,9406,360,364.2,35.5,2000,15,Pass
+B26-0040,2026-11-07,  Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,6.07,25863,200,199.9,40.8,1750,17,passed
+B26-0869,27 Nov 2026,Morning,line 2,Moisturizing Cream,Cream,Youssef Nabil,5.95,23591,200,201.5,40.9,4900,76,Pass
+B26-0277,07 Apr 2026,Evening,Line 3,Hair Styling Gel   ,Gel,Youssef Nabil,6.5,16945,300,307.2,29.1,3000,28,Pass
+B26-0569,2026-01-22,Morning,Line 2,Hair Styling Gel,Gel,Youssef Nabil,6.72,18890,300,295.8,30.3,3200,31,Pass
+B26-0871,2026-11-03,Morning,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.19,8938,360,356.5,35.4,1750,25,Pass
+B26-0768,2026-04-11,Evening,Line 1,  Keratin Conditioner,Conditioner,N/A,"4,19",9278,360,363.2,34.5,4550,47,PASS
+B26-0967,2026-08-12,Morning,Line  1,Coffee Body Scrub,Scrub,Ahmed Ali,5.57,27560,250,256.0,30.8,2100,44,Pass
+B26-0461,2026-11-23,Night,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.27,4595,400,398.3,28.3,3550,48,Pass
+B26-0820,2026-11-03,Evening,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil,5.63,23593,250,250.0,31.4,2550,8,Fail
+B26-0928,27/05/2026,Night,line 1,Hair Styling Gel,Gel,Ahmed Ali,6.39,17657,300,301.4,29.9,3150,26,Pass
+B26-0221,2026-04-28,Night,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.5,32724,250,null,32.0,3650,42,passed
+B26-0913,2026-01-05,Evening,Line 3,Hair Styling Gel,Gel,Omar Said,6.78,16466,300,294.6,28.7,4850,55,Pass
+B26-0907,2026-03-03,Morning,Line 3,Hair Styling Gel,Jel,Youssef Nabil,7.06,18844,300,305.0,26.2,2700,23,Fail
+B26-0731,03/10/2026,Night,Line 2,Argan Shampoo,Shampoo,Youssef Nabil,5.32,4936,400,399.8,29.2,4950,57,Pass
+B26-0373,28 Feb 2026,Morning,Line 1,Moisturizing Cream,Cream,Mona Hassan,6.26,-,200,202.2,40.0,3350,24,Pass
+B26-0268,2026-06-25,Morning,L1,Moisturizing Cream,Cream   ,Mona Hassan,5.82,27334,200,197.5,42.0,4400,61,P
+B26-0397,2026-10-27,Morning,L2,Argan Shampoo,Shampoo,Sara Adel,5.91,4672,400,396.4,31.4,3350,43,Pass
+B26-0410,2026-04-29,Evening,Line 2,Moisturizing Cream,Cream,Sara Adel,5.75,26551,200,200.9,350,3800,49,Pass
+B26-0578,2026-03-19,Evening,Line 2,Coffee Body Scrub,Scrub,Sara Adel,6.05,28594,250,243.8,30.4,4600,42,Pass
+B26-0712,27 Mar 2026,Evening,Line 3,Argan Shampoo,  Shampoo,Mona Hassan,5.73,4922,400,395.5,28.4,1600,22,Pass
+B26-0197,2026-06-01,Morning,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.46,28540,250,252.7,,4050,59,PASS
+B26-0425,23 Jul 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.81,27832,250,250.7,30.3,3850,25,P
+B26-0450,2026-07-27,Night,Line 2,Hair Styling Gel,gel,Omar Said,"6,11",18282,300,298.9,28.6,3500,52,Pass
+B26-0495,2026-07-11,evening,Line 1,Keratin Conditioner,conditioner,Omar Said,N/A,9844,360,366.1,36.3,3050,69,Hold
+B26-0022,2026-11-30,Morning,Line 2,Argan Shampoo,Shampoo,Sara Adel,6.0,5099,400,400.0,33.4,3000,29,Fail
+B26-0250,10 Oct 2026,Night,Line 1,Keratin Conditioner,Conditioner   ,Mona Hassan,4.08,9431,360,364.7,36.1,4050,44,passed
+B26-0596,28/04/2026,Evening,Line 1,Coffee Body Scrub,Scrub,Ahmed Ali,5.51,30337,250,null,34.0,2750,46,Pass
+B26-0013,2026-11-17,Night,Ln-1,Argan Shampoo,Shampoo,Youssef Nabil,5.41,N/A,400,397.9,29.5,2500,8,passed
+B26-0908,04/06/2026,Morning,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.32,29020,250,-,32.7,1750,34,Fail
+B26-0620,15 Aug 2026,Morning,Line 2,hair styling gel,Gel,  Ahmed Ali,"6,43",17674,300,301.5,27.6,5000,60,P
+B26-0754,20/08/2026,Morning,Line 1,Hair  Styling  Gel,Gel,Sara Adel,6.96,20226,300,301.7,30.0,2550,26,Fail
+B26-0847,2026-05-24,Morning,Line 3,Hair Styling Gel,Gel,Omar Said,6.85,17363,300,300.0,29.6,4500,21,P
+B26-0715,2026-01-10,Night,Line 3,Hair Styling Gel,Gel,Omar Said,6.33,18516,300,307.0,29.2,4150,57,Pass
+B26-0947,2026-09-14,Evening,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,3.85,8895,360,354.2,32.2,3650,34,Pass
+B26-0230,17/01/2026,Night,Line 2,Hair Styling Gel,Gel,Ahmed Ali,7.0,N/A,300,306.3,29.0,2400,29,Fail
+B26-0840,2026-09-26,Night,Line 1,Moisturizing Cream,Cream,Mona Hassan,5.97,23749,200,201.0,39.2,2650,35,Pass
+B26-0621,13/11/2026,Evening,Line 1,Moisturizing Cream   ,Cream,Ahmed Ali,6.13,23399,200,200.7,40.3,2700,24,Pass
+B26-0281,2026-02-12,Night,Line  3,Coffee Body Scrub,Scrub,Ahmed Ali,5.7,32337,250,251.6,34.6,4900,43,Pass
+B26-0159,2026-08-17,Night,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.61,28669,250,249.0,null,1750,18,Pass
+B26-0252,2026-02-22,Evening,Line 3,Hair Styling Gel,Gel,-,6.5,18478,300,295.7,27.3,2200,31,Pass
+B26-0698,2026-06-16,Morning,Line 1,Moisturizing Cream,Cream,Omar Said,5.99,31876,200,196.8,42.2,2300,16,Fail
+B26-0454,2026-05-26,Night,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.14,8693,360,,34.1,1700,19,Pass
+B26-0687,2026-06-15,Morning,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.42,8898,360,361.0,36.4,4200,48,Pass
+B26-0332,22 Jul 2026,Evening,Line 1,ARGAN SHAMPOO,Shampoo,  Omar Said,5.67,4717,400,397.2,null,3200,3354,Pass
+B26-0822,21 Jun 2026,Night,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.83,5190,400,401.2,28.3,2950,40,Fail
+B26-0301,07/03/2026,Evening,Line 3,Moisturizing Cream,Cream,Sara Adel,6.36,26853,200,200.4,39.3,4450,101,Hold
+B26-0719,2026-09-09,Evening,Line 2,Hair Styling Gel,GEL,Omar Said,6.68,18774,300,-200,28.0,2800,0,Pass
+B26-0901,2026-04-03,Morning,Line 1,Hair Styling Gel,Gel,Sara Adel,6.66,20294,300,298.6,27.4,2250,29,Pass
+B26-0137,27/01/2026,Night,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.58,16235,300,301.5,28.3,3950,40,Pass
+B26-0887,03 Sep 2026,Night,Line 1,Keratin Conditioner,Conditioner,Sara Adel,3.87,9013,360,357.6,33.3,2250,14,Pass
+B26-0808,2026-11-13,Evening,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.46,8926,360,355.2,null,2100,21,Pass
+B26-0805,2026-11-06,Morning,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.03,8753,360,362.0,-,4400,52,Pass
+B26-0349,19/03/2026,Morning,Line 1,Argan Shampoo,Shampo,Sara Adel,5.6,4660,400,394.8,31.1,4400,80,PASS
+B26-0150,2026-05-03,Night,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.68,4009,400,404.1,29.3,4650,58,Pass
+B26-0659,2026-10-29,Night,Line 1,Moisturizing Cream,Cream,Omar Said,6.19,25212,200,-,39.4,2100,26,Pass
+B26-0415,2026-09-03,Morning,L1,Moisturizing Cream,Cream,Youssef Nabil,5.71,25307,200,198.5,38.8,3050,55,Pass
+B26-0582,2026-04-08,Evening,Line 1,Moisturizing Cream,Cream,Youssef Nabil,null,25731,200,201.2,39.6,4600,24,Pass
+B26-0096,11/05/2026,Morning,Ln-1,Moisturizing Cream,Cream,Sara Adel,"6,0",23130,200,195.5,38.8,4950,63,Pass
+B26-0811,2026-02-07,Morning,Line 2,ARGAN SHAMPOO,Shampoo,Ahmed Ali,5.29,4137,400,395.7,30.3,4050,61,Pass
+B26-0078,2026-06-05,Night,Line 1,Moisturizing Cream,Cream,Sara Adel,5.77,23700,200,194.5,38.2,2000,,Fail
+B26-0902,2026-11-12,MORNING,Line 2,Argan Shampoo,Shampoo,N/A,5.55,4695,400,409.1 g,28.7,2950,47,Pass
+B26-0183,16 Oct 2026,Night,Line 3,Moisturizing Cream,Creem,Ahmed Ali,5.88,28062,200,197.6,41.7,4150,17,Pass
+B26-0587,23 Apr 2026,Night,Line 3,Hair Styling Gel,Gel,,6.64,18327,300,296.4,30.4,4050,23,Pass
+B26-0773,14 Nov 2026,Morning,Line 1,Moisturizing Cream,Cream,Ahmed Ali,5.85,23914,200,null,39.0,4400,23,Pass
+B26-0519,2026-03-02,Night,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,"4,65",8047,360,367.4,35.1,1550,3,Fail
+B26-0318,2026-08-20,Morning,Line 2,Keratin Conditioner,Conditioner,Mona Hassan,4.37,10089,360,363.7,34.6,2150,34,Pass
+B26-0195,05/01/2026,Evening,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.41,4908,400,403.9,29.4,4400,80,Pass
+B26-0115,16/06/2026,Night,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.28,19156,300,,29.7,4250,77,passed
+B26-0017,2026-08-13,Morning,Line 1,Coffee Body Scrub,Scrub,Ahmed Ali,5.99,28642,250,250.0,32.5,1600,14,Pass
+B26-0886,26/03/2026,Evening,Line 3,Argan Shampoo,Shampoo,Youssef Nabil,5.24,4382,400,399.1,29.2,1550,36,Hold
+B26-0690,2026-03-09,Morning,Line 1,Moisturizing Cream,Cream,Sara Adel,5.92,27328,200,202.0,38.9,3500,47,Pass
+B26-0743,2026-03-09,Morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.52,16510,300,296.2,28.4,4350,73,P
+B26-0371,26/07/2026,Night,Line 3,Argan Shampoo,Shampo,Sara Adel,5.26,4710,400,402.1,30.0,3400,57,Pass
+B26-0708,06/11/2026,Morning,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.38,4472,400,407.2,29.7,4000,49,Pass
+B26-0860,18 Apr 2026,Evening,Line 3,Keratin Conditioner,Conditioner,Sara Adel,4.21,9849,360,351.8,35.4,2600,52,Pass
+B26-0360,2026-09-04,Morning,LINE 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.02,8977,360,360.3,33.5,4650,11,Pass
+B26-0661,2026-04-20,Night,Line 3,Hair Styling Gel,Gel,Ahmed Ali   ,6.48,18382,300,303.6,28.0,2900,8,Pass
+B26-0633,15/06/2026,Morning,Line 1,Hair Styling Gel,Gel,Mona Hassan,6.79,16304,300,298.8,26.8,3800,66,PASS
+B26-0777,2026-01-30,Morning,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.23,10161,360,358.7,34.8,3700,48,Pass
+B26-0645,17 Jul 2026,Evening,Line 1,Argan Shampoo,shampoo,Ahmed Ali,5.44,4917,400,395.0,33.8,4300,54,Pass
+B26-0859,2026-03-05,Evening,Line 1,Hair Styling Gel,Gel,Omar  Said,6.44,20417,300,295.5,27.1,2850,11,Fail
+B26-0510,2026-02-03,Evening,Line 1,Keratin Conditioner,Conditioner,Sara Adel,3.96,9693,360,369.6,33.1,3550,51,Fail
+B26-0321,2026-05-25,Evening,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.77,30901,250,247.0,33.2,4600,67,Pass
+B26-0875,21 Apr 2026,Night,Line 2,Coffee Body Scrub,Scrub,Omar Said,"6,09",29246,250,250.6,33.4,2300,26,PASS
+B26-0093,2026-11-20,Morning,Line 2,Keratin Conditioner,Conditioner,Mona Hassan,"4,13",8524,360,360.3,35.6,2100,26,Pass
+B26-0742,2026-06-28,Evening,Line 2,Hair Styling Gel,Gel,Sara Adel,"6,9",18347,300,300.4,26.7,4350,54,pass 
+B26-0179,2026-01-27,Night,Line 3,Moisturizing Cream,Cream,Youssef Nabil,5.87,24507,200,199.1,39.8,4700,28,Pass
+B26-0325,31 Jul 2026,Evening,  Line 3,Hair Styling Gel,Gel,mona hassan,"6,79",17692,300,293.5,27.0,4800,31,Pass
+B26-0234,18/05/2026,Evening,Line 1,Argan Shampoo,Shampoo,Ahmed Ali,5.66,N/A,400,406.2,28.4,3500,20,Pass
+B26-0552,2026-11-12,Evening,Line 3,Moisturizing Cream,Cream,Omar Said,5.68,23980,200,199.3,39.5,3400,-,Pass
+B26-0607,2026-02-26,Morning,Line 2,Argan Shampoo,Shampoo,Mona Hassan   ,5.32,4736,400,404.4,30.4,1900,7,Pass
+B26-0342,25/05/2026,Evening,Line 2,Hair Styling Gel,Gel,Omar Said,6.54,17819,300,301.6,32.1,3550,N/A,Pass
+B26-0092,14 Jul 2026,Morning,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.79,19696,300,298.6,29.3,4950,40,Pass
+B26-0512,2026-08-22,  Night,Line 1,Moisturizing Cream,Creem,Youssef Nabil,5.93,25239,200,199.4,41.8,4000,47,Pass
+B26-0177,12/01/2026,Night,line 3,Moisturizing Cream,Cream,Sara Adel,6.19,25937,200,198.3,40.3,3750,59,Pass
+B26-0357,2026-08-16,Night,Line 3,Moisturizing Cream,Cream,Omar Said,5.8,26505 cP,200,198.6,40.1,1550,14,Pass
+B26-0774,04/02/2026,evening,Line 2,  Hair Styling Gel,Gel,Sara Adel,6.47,15984,300,-,28.6,4750,50,Pass
+B26-0953,2026-11-14,Evening,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.57,4484,400,401.9,27.7,1550,20,Pass
+B26-0561,09/06/2026,  Night,Line 2,Hair Styling Gel,Gel,Sara Adel,6.14,16223,300,299.5,28.0,4400,28,Pass
+B26-0572,09 Apr 2026,Night,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,5.95,32852,250,250.9,33.9,2850,40,PASS
+B26-0215,2026-03-15,morning,Line 2,Coffee Body Scrub,Scrub,ahmed ali,"5,97",25623,250,242.7,30.5,4850,70,Fail
+B26-0746,19/10/2026,Morning,Line 1,Argan Shampoo,Shampoo,Omar Said,5.43,3979,400,398.9,29.7,4900,58,PASS
+B26-0845,2026-08-08,Evening,Line 3   ,Hair Styling Gel,Gel,null,6.33,19631,300,298.3,29.1,3000,56,Pass
+B26-0470,07/09/2026,Night,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,null,9193,360,372.1,35.6,4300,16,F
+B26-0760,2026-07-12,Morning,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.69,-,250,247.5,33.1,1550,30,Pass
+B26-0800,21/10/2026,Evening,Line 1,Hair Styling Gel,Gel,Sara Adel,6.44,20365,300,292.5,28.4,4900,82,Fail
+B26-0457,31 Jul 2026,Morning,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.79,31782,250,255.5,32.0,2350,20,Pass
+B26-0284,27 Mar 2026,Morning,Line 2,Coffee Body Scrub,Scrub,sara adel,5.67,27577,250,253.6,33.7,2250,13,P
+B26-0737,2026-04-20,Night,Line 2,Moisturizing Cream,Cream,Sara Adel,5.8,25557,200,196.8,39.7,4800,66,Pass
+B26-0361,2026-02-21,Morning,Line 1,Argan Shampoo,Shampoo,Omar Said,5.76,4244,400,387.3,31.1,3150,30,Fail
+B26-0880,2026-07-13,Morning   ,Line 3,  Argan Shampoo,Shampoo,Omar Said,5.38,4721,400,399.6,32.5,2250,21,Pass
+B26-0368,2026-10-13,Evening,Line 2,Keratin Conditioner,  Conditioner,Mona Hassan,4.35,9675,360,356.3,38.5,4700,60,Pass
+B26-0260,06/08/2026,Evening,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.1,9948,360,364.9,35.0,1700,13,Pass
+B26-0952,07/07/2026,Night,Line 2,Moisturizing Cream,Cream   ,  Omar Said,5.83,22557,200,199.7,39.8,4100,57,Pass
+B26-0822,21 Jun 2026,Night,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.83,5190,400,401.2,28.3,2950,40,Fail
+B26-0423,2026-04-07,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,6.16,30119,250,253.6,32.1,4800,92,Pass
+B26-0300,2026-11-19,Morning,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.25,30813,250,249.5,29.1,1950,12,Fail
+B26-0102,2026-09-04,Morning,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.65,31719,250,249.5,33.9,4450,24,Pass
+B26-0668,2026-03-23,  Morning,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.26,8978,360,361.0,35.3,5000,40,Pass
+B26-0025,2026-01-26,Night,Line 1,  Argan Shampoo,Shampoo,Mona Hassan,5.28,4312,400,401.7,29.3,4750,70,Pass
+B26-0186,10/06/2026,Night,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.11,23423,200,201.2 g,40.5,4500,79,pass 
+B26-0581,01/04/2026,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,3.66,8446,360,358.1,33.9,3950,69,Fail
+B26-0222,28/03/2026,Night,Line 3,Moisturizing Cream,Cream,ahmed ali,6.41,24823,200,197.8,41.2,2650,44,Pass
+B26-0839,2026-03-15,Morning,Line 1,Coffee Body Scrub,Scrub,Ahmed Ali,5.78,-,250,250.0,29.7,1500,31,Pass
+B26-0934,2026-08-24,Morning,Line 1,Coffee Body Scrub,Scrub,Ahmed Ali,5.76,32539,250,254.6,35.3,3050,30,Pass
+B26-0409,21 Sep 2026,Evening   ,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,"4,28",N/A,360,354.9,34.2,2400,27,passed
+B26-0039,2026-01-15,Evening,Line 3,Coffee Body Scrub,Scrub,Omar Said,6.24,33693,250,253.3,35.5,3150,58,Pass
+B26-0686,01/05/2026,Morning,  Line 1,Coffee Body Scrub,Scurb,Sara Adel,5.91,26615,250,245.6,30.4,4400,77,Pass
+B26-0588,20/04/2026,Evening,Line 1,Coffee Body Scrub,Scrub,,6.34,30251,250,246.0,31.6,2400,34,failed
+B26-0472,2026-06-15,Morning,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil,5.73,29814,250,247.6,33.6,5000,11,PASS
+B26-0868,2026-01-12,Night,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.21,7407,360,353.4,32.7,2100,27,Fail
+B26-0891,2026-09-05,Night,Line 3,Coffee Body Scrub,Scrub   ,Ahmed Ali,5.76,31399,250,249.7,30.1,2850,63,Hold
+B26-0041,2026-10-03,Evening,Line 3,Hair Styling Gel,Gel,Omar Said,6.3,15241 cP,300,299.8,27.0,4250,79,Fail
+B26-0404,2026-03-28,Evening,Line 2,Moisturizing Cream,Cream,Mona Hassan,5.88,26315,200,200.1,40.4,4250,85,Pass
+B26-0709,2026-08-24,Night,Line 2,Moisturizing Cream,Cream,Sara Adel,5.84,21706,200,203.2,39.6,4600,41,Fail
+B26-0619,2026-10-07,Night,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.7,4456,400,398.5,28.4,3350,67,Pass
+B26-0595,01/04/2026,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.53,18256,300,298.6,27.9,3000,32,Pass
+B26-0370,21 Oct 2026,Night,Line 3,Moisturizing Cream,Cream,Ahmed Ali,5.82,21732,200,201.5,-99,4650,59,Fail
+B26-0245,01/11/2026,Night,Line 3,Hair Styling Gel,Gel,Sara Adel,6.44,17594,300,300.6,25.8,3750,57,Pass
+B26-0718,24/03/2026,Morning,Line 1,Moisturizing Cream,Cream,Mona Hassan,5.9,23971,200,198.6,40.0,2300,10,Pass
+B26-0938,2026-02-26,Morning,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.91,32416,250,255.1,34.5,4700,64,Pass
+B26-0590,02/04/2026,Night,Line 1,Argan Shampoo,shampoo,  Mona Hassan,5.46,4941,400,396.6,29.0,4500,43,Pass
+B26-0101,16/02/2026,Night,Line 2,Keratin Conditioner,Conditioner,Mona Hassan,4.36,8698,360,357.5,35.5,4950,76,Pass
+B26-0979,2026-08-03,Night,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,4.06,9385,360,366.6,33.5,2650,23,Pass
+B26-0111,26/02/2026,Evening,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.17,8877,360,367.6,35.2,3000,33,Pass
+B26-0617,2026-06-12,Morning,Line 2,Argan Shampoo,Shampoo,Sara Adel,5.29,4346 cP,400,397.8,30.7,1700,8,Pass
+B26-0044,2026-08-15,Night,Line 1,Moisturizing Cream   ,Cream,Omar Said,6.37,23865,200,200.6,36.8,2550,35,Pass
+B26-0392,2026-05-12,Night,Line 3,Moisturizing Cream,Cream,Sara Adel,5.91,23618,200,199.5,42.4,3850,27,pass 
+B26-0846,2026-06-19,Morning,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,5.68,30057,250,249.8,33.0,2350,19,pass 
+B26-0786,2026-10-02,Morning,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,4.18,8902,360,362.4,35.0,3250,61,Pass
+B26-0385,2026-10-10,  Night,Line 3,Coffee Body Scrub,Scrub,Omar Said,6.14,31149 cP,250,251.8,34.9,4300,74,Pass
+B26-0580,2026-01-29,Morning,Line 2,Moisturizing Cream,Cream,Omar Said,5.79,22020,200,195.5,41.6,3650,,Pass
+B26-0622,2026-10-03,Morning,Line 2,Argan Shampoo,Shampoo,Omar Said,5.42,4777,400,394.1,33.9,4000,33,Pass
+B26-0575,2026-02-01,Morning,  Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.65,31268,250,257.0,33.4,3150,40,Fail
+B26-0855,2026-04-30,Evening,L1,Moisturizing Cream,cream,Omar Said,6.02,25855 cP,200,200.9,,2700,32,P
+B26-0107,2026-11-12,Evening,Line 1,Moisturizing Cream,Cream,Omar Said,5.55,27349,200,202.3,40.3,4300,36,Fail
+B26-0273,12/03/2026,Night,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.5,32585,250,253.0,30.5,2400,42,Pass
+B26-0445,31/08/2026,Evening,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.25,8631,360,345.8,35.0,4800,37,Fail
+B26-0765,2026-05-10,Evening,  Line 2,Hair Styling Gel,Gel,Ahmed Ali,6.31,N/A,300,303.8,28.0,1800,26,failed
+B26-0227,2026-07-27,Morning,Line 1,Coffee Body Scrub,Scrub,Sara Adel,5.64,30399,250,249.2,30.8,2000,12,PASS
+B26-0679,2026-11-25,Night,Line 3,Moisturizing Cream,Cream,Mona Hassan,6.15,26336,200,198.6,N/A,2000,29,Pass
+B26-0691,04 Jul 2026,Morning,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.96,29234,250,253.0 g,30.6,3150,21,Pass
+B26-0745,2026-01-13,Night,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,3.85,8508,360,358.5,33.1,2250,24,pass 
+B26-0498,2026-05-26,Morning,Line 2,Argan Shampoo,Shampoo,Omar Said,5.34,4648,400,407.1,29.8,1550,27,Pass
+B26-0104,2026-02-25,Night,Ln-1,Coffee Body Scrub,Scrub,Ahmed Ali,6.07,28921,250,247.0 g,29.4,3550,13,P
+B26-0014,08/09/2026,MORNING,Line 1,  Coffee Body Scrub,Scrub,Mona Hassan,5.71,34795,250,250.8,34.0,3450,18,Fail
+B26-0086,2026-08-01,Morning,Line 3   ,Coffee Body Scrub,Scrub,Youssef Nabil,5.7,32986,250,242.8,32.1,3950,72,Fail
+B26-0366,07/09/2026,Morning,Line 3,Moisturizing Cream,Cream,Youssef Nabil,5.75,null,200,201.6,41.1,3500,45,P
+B26-0671,2026-11-04,Evening,LINE 1,Keratin Conditioner,Conditioner,Mona Hassan,4.49,9793,360,357.3,36.7,3950,58,Pass
+B26-0741,2026-03-15,Evening,Line 1,Argan Shampoo,Shampoo   ,Ahmed Ali,5.68,4827,400,409.7,31.0,3300,46,Pass
+B26-0924,18 Nov 2026,Night,Line 2,Coffee Body Scrub,Scrub,Mona Hassan,6.04,29581,250,249.8,33.8,2150,29,Pass
+B26-0521,2026-11-18,Night,Line 3,Hair Styling Gel,Gel,Youssef Nabil,72,17167,300,301.9,28.3,3700,79,Pass
+B26-0656,07/03/2026,Evening,Line 1,Argan Shampoo,Shampoo,Sara Adel,5.32,4651,400,396.2,30.0,3650,39,Pass
+B26-0761,2026-08-16,Night,Line 2,Keratin  Conditioner,Conditioner,Mona Hassan,4.56,9061,360,360.3,32.7,3750,57,passed
+B26-0722,23/02/2026,Morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.22,17220,300,292.1,26.5,2200,31,Fail
+B26-0865,02 Jul 2026,Night,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.64,4467 cP,400,412.7,31.4,3650,3,Fail
+B26-0932,2026-07-16,Night,Line 1,Keratin Conditioner,Conditioner,Mona  Hassan,4.12,9863,360,363.4,32.4,2900,30,Pass
+B26-0654,2026-09-07,Night,Line 2,Moisturizing Cream,Cream,Sara Adel,5.91,null,200,196.9,38.1,4950,61,passed
+B26-0059,2026-03-27,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.35,26660,250,249.0,29.4,2500,35,Fail
+B26-0783,01/04/2026,Evening,Line 1,Argan Shampoo,Shampoo,Omar Said,5.77,3922,400,407.2,30.3,3900,23,Pass
+B26-0443,2026-06-25,Evening,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.33,19105,300,301.4,30.3,3850,33,Pass
+B26-0507,2026-04-07,Night,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.31,9250,360,360.5,32.9,3200,21,Pass
+B26-0248,2026-06-09,Evening,Line 3,Coffee Body Scrub,Scrub,Sara Adel,6.08,27969,250,254.4,30.6,2100,23,Pass
+B26-0798,2026-03-07,Evening,Line 1,Hair Styling Gel,Gel,Sara Adel,6.66,17294,300,305.5,null,3750,45,Pass
+B26-0614,29 Sep 2026,Morning,Line 2,Hair Styling Gel,Jel,Mona Hassan,6.61,18746,300,296.7,27.7,3450,50,passed
+B26-0974,23/03/2026,Morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.49,18806,300,299.2,29.3,2450,36,Pass
+B26-0091,2026-03-15,Night,Line 1,Argan Shampoo,Shampoo,-,5.23,4746,400,403.1,31.4,3150,25,Pass
+B26-0714,29 May 2026,Morning,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.45,19238,300,300.8,25.6,4600,52,Pass
+B26-0536,05/09/2026,night,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.84,29718,250,246.4,32.1,2100,19,Pass
+B26-0942,2026-01-15,Evening,Line 1,Coffee Body Scrub   ,Scrub,Youssef Nabil,5.9,30082 cP,250,251.8,32.8,1550,21,Pass
+B26-0299,2026-05-08,Morning,Line 1,Hair Styling Gel,Gel,Sara Adel,6.58,18327,300,300.5,27.3,1850,34,Pass
+B26-0499,2026-02-25,Evening   ,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,6.24,30504,250,null,31.1,3900,16,Pass
+B26-0173,2026-05-06,Evening,Line 1,Moisturizing Cream,Cream,Omar Said   ,6.11,22495,200,199.7,40.6,1850,27,Pass
+B26-0729,05 Jun 2026,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.47,16924,300,296.2,30.3,4850,47,Pass
+B26-0841,04 Apr 2026,Morning,Ln-2,Moisturizing Cream,Cream,Sara Adel,5.89,24986,200,198.5,39.6,2750,41,P
+B26-0478,2026-10-13,Night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.38,29819,250,243.7,33.2,1850,7,Fail
+B26-0642,2026-05-25,night,Line 3,Keratin Conditioner,Conditioner,Sara Adel,4.37,9497,360,366.4,37.4,2850,34,Pass
+B26-0984,2026-10-26,Evening,Line 2,Argan Shampoo,Shampoo,Sara Adel,5.65,4612,400,393.8,30.5,4600,68,Pass
+B26-0858,2026-03-17,Night,line 2,Moisturizing Cream,Cream,Omar Said,6.37,24210,200,199.2,38.6,1700,7,Pass
+B26-0391,2026-11-29,Evening,Line 2,Hair Styling Gel,Gel,Ahmed Ali,6.83,18103,300,292.6,29.1,3050,58,Pass
+B26-0042,2026-06-03,Morning,Line 1,Argan Shampoo,  Shampoo,Sara Adel,5.64,4033,400,399.7,28.9,5000,94,P
+B26-0279,2026-03-30,Morning,Line 2,Hair Styling Gel   ,Gel,Youssef Nabil,6.54,14878,300,300.1,27.7,1900,29,Fail
+B26-0857,24/09/2026,Evening,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.05,8278,360,360.5,35.1,4400,36,PASS
+B26-0937,04/04/2026,Night,Line 3,Keratin Conditioner,Conditionor,Ahmed Ali,4.08,9065,360,349.6,34.4,4500,36,Fail
+B26-0158,2026-02-10,Morning,Line 2,Moisturizing Cream,Cream,Omar Said,5.8,19826,200,203.3,40.5,2150,33,Fail
+B26-0466,23/03/2026,Evening,Ln-3,Coffee Body Scrub,Scrub,Omar Said,5.72,29575,250,249.4,33.7,3100,29,Pass
+B26-0914,2026-03-02,Evening,Line 1,Hair Styling Gel,Gel,Omar Said,6.93,18183,300,301.0,28.0,2400,32,Pass
+B26-0555,15/07/2026,Evening,Line 1,MOISTURIZING CREAM,Cream,Omar Said,5.86,25477,200,200.6,40.7,3950,57,P
+B26-0128,2026-02-28,Night,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,"5,67",25478,250,254.4,33.7,4400,99,Fail
+,,,,,,,,,,,,,,
+B26-0306,2026-08-30,Morning,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.67,3971,400,398.5,34.1,2100,25,Pass
+B26-0449,10 Feb 2026,Evening   ,Line 3,Moisturizing Cream,Cream,,5.87,25977,200,199.1,39.4,2550,12,Pass
+B26-0677,2026-08-30,Night,Line 1,Moisturizing Cream,Cream,Omar Said,5.96,21014,200,198.8,41.4,2100,32,Fail
+B26-0238,27 Mar 2026,Morning,Line 3,Argan Shampoo,Shampoo,SARA ADEL,5.65,4197,400,402.0,null,3100,37,Pass
+B26-0483,2026-10-16,Evening,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,4.0,8827,360,353.2,34.2,3800,65,Pass
+B26-0997,2026-10-26,Night,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,4.09,9080,360,364.7,33.1,4100,29,Pass
+B26-0975,2026-10-20,Morning,Line 2,Argan Shampoo,Shampoo,Mona Hassan,5.23,4849,400,403.6,31.2,3750,55,passed
+B26-0106,2026-07-09,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.11,23617,200,196.5,-,2450,25,Pass
+B26-0537,19 Jan 2026,Morning,Line 2,Keratin Conditioner,Conditioner,Sara Adel,3.86,null,360,359.6,35.0,1750,16,passed
+B26-0970,2026-07-11,Evening,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.44,null,400,394.4,29.8,3450,66,Pass
+B26-0534,2026-05-20,Morning,Line 3,Argan Shampoo,Shampoo,Omar Said,5.6,4183,400,402.9,30.1,3400,59,Pass
+B26-0867,26 Aug 2026,Morning,Line  2,Argan Shampoo,Shampoo,Youssef Nabil,5.71,-,400,398.9,32.2,3850,55,Pass
+B26-0972,04 May 2026,Night,Line 2,Moisturizing Cream,Cream,Mona Hassan,5.73,23361,200,199.2,38.9,1800,15,Pass
+B26-0885,2026-04-28,Morning,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.35,20341,300,303.5,27.5,3500,55,Fail
+B26-0912,2026-07-16,Morning,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.09,16842,300,298.6,27.2,1500,14,Pass
+B26-0733,2026-02-26,Morning,Line 2,Hair Styling Gel,Gel,Omar Said,6.45,15596,300,299.7 g,29.8,2250,42,Fail
+B26-0923,2026-02-13,Morning,Line 1,Coffee Body Scrub,  Scrub,Youssef Nabil,5.87,32296,250,247.0,31.4,2500,24,Pass
+B26-0816,2026-05-03,Night,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,5.81,30116,250,250.5,32.3,2700,32,Pass
+B26-0455,2026-08-28,Night,Line 3   ,Moisturizing Cream,Cream,Youssef Nabil,6.27,24658 cP,200,199.6,41.6,4950,74,Pass
+B26-0211,2026-08-13,Night,Line 3,Moisturizing Cream,Cream,Omar Said,"6,02",26218,200,200.5,39.6,4700,73,Pass
+B26-0998,2026-09-02,Morning,Line 2,Hair Styling Gel,Gel,Omar Said,6.25,16175,300,291.6,26.9,2900,55,Fail
+B26-0689,15 Jul 2026,Night,  Line 2,Hair Styling Gel,Gel,Omar Said,6.43,19194,300,293.5,N/A,1750,15,Pass
+B26-0600,08/09/2026,Night,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.37,18570,300,298.1,26.4,1550,20,Pass
+B26-0127,2026-07-23,Night,Line 3,Argan  Shampoo,Shampoo,Sara Adel,5.54,4429 cP,400,410.7,30.4,3500,21,Fail
+B26-0412,13 Jul 2026,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,5.85,23311,200,202.6,40.9,3900,26,Pass
+B26-0749,27 May 2026,Evening,Line 1,Keratin Conditioner,Conditioner   ,Ahmed Ali,4.3,9380,360,363.1,35.7,4100,46,Pass
+B26-0283,2026-01-29,Evening,Line  3,Hair Styling Gel,Gel,Youssef Nabil,6.37,19930,300,299.9,27.2,2350,26,Pass
+B26-0784,2026-05-03,Night,Line 1,Moisturizing Cream,Cream,Ahmed Ali,5.62,23846,200,201.7,40.9,4250,73,Pass
+B26-0073,02 Aug 2026,Night,Line 2,Hair Styling Gel,Gel,Omar Said,6.19,16619,300,300.7,29.8,4350,67,Pass
+,,,,,,,,,,,,,,
+B26-0359,12/04/2026,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,5.7,23079,200,203.2,36.5,3750,40,Pass
+B26-0255,18/07/2026,Morning,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.4,18337,300,298.3,28.6,4900,46,pass 
+B26-0199,21 Oct 2026,Night,line 3,Hair Styling Gel   ,Gel,Omar Said,6.82,18131,300,299.5,27.5,2250,20,Pass
+B26-0606,22 Oct 2026,Night,Line 3,Hair Styling Gel,Gel,Omar Said,6.46,18611,300,293.9,30.7,1850,31,Pass
+B26-0744,2026-07-18,Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,6.29,25189,200,202.4,,4300,37,Pass
+B26-0986,19/09/2026,Evening,Line 2,Argan Shampoo,Shampoo,Ahmed Ali,5.72,4493,400,404.9,27.6,4850,28,Pass
+B26-0662,2026-06-22,Morning,Line 3,Hair Styling Gel,Jel,Omar Said,6.11,17761,300,304.6,26.4,3700,40,Pass
+B26-0164,2026-03-11,Night,Line 2,Argan Shampoo,Shampoo,Omar Said,5.8,4708,400,395.8,31.3,2050,17,Pass
+B26-0401,2026-11-12,Night,Line 2,KERATIN CONDITIONER,Conditioner,Youssef Nabil,4.27,8643,360,363.2,37.4,1800,34,Pass
+B26-0249,2026-02-04,Night,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil,null,33639,250,254.4,33.9,2150,22,Pass
+B26-0165,2026-10-09,Morning,Ln-1,Argan Shampoo,Shampoo,Mona Hassan,5.05,4326,400,404.5,28.1,2600,35,Fail
+B26-0883,05/01/2026,Evening,Line 3,Coffee  Body  Scrub,Scrub,Mona Hassan,5.67,26940,250,249.1,31.3,3200,62,Pass
+B26-0712,27 Mar 2026,Evening,Line 3,Argan Shampoo,  Shampoo,Mona Hassan,5.73,4922,400,395.5,28.4,1600,22,Pass
+B26-0144,2026-08-14,Morning,Line 3,Hair Styling Gel,  Gel,Mona Hassan,N/A,17004,300,300.7,26.6,2500,40,Pass
+B26-0421,04 Aug 2026,Night,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.46,18273,300,297.4,27.8,4550,60,Pass
+B26-0061,03/03/2026,Morning,Line 2,Hair Styling Gel,Gel,Sara Adel,6.58,16440,300,304.3,28.5,3850,71,Pass
+B26-0069,2026-09-05,Evening,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.15,9829,360,360.4,33.0,2100,-,Pass
+B26-0609,17/05/2026,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,-,29950,250,252.7,32.5,4350,25,Pass
+B26-0628,14/01/2026,Morning,Line 3,Keratin Conditioner,Conditioner,Omar Said,4.04,9093,360,357.6,34.3,4500,84,Pass
+B26-0810,2026-02-23,Night,Line 1,Argan Shampoo,Shampoo,Sara Adel,5.38,3952,400,399.8,29.2,2800,-,passed
+B26-0214,2026-06-13,Evening,Line 1,Hair Styling Gel,Gel,Mona Hassan,"6,48",17572 cP,300,296.5,27.7,4900,73,Pass
+B26-0320,22/03/2026,Night,Line 3,  Moisturizing Cream,Cream,YOUSSEF NABIL,5.78,26481,200,200.7,41.5,5000,55,Pass
+B26-0849,2026-11-10,Morning,Line 3,Moisturizing Cream,Cream,Sara Adel,6.06,23441,200,205.3 g,38.7,4500,98,Fail
+B26-0570,2026-08-25,Night,Line 2,Moisturizing Cream,Cream,Mona Hassan,6.15,25421,200,196.1,39.8,2700,14,Pass
+B26-0726,2026-03-12,  Night,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.45,9207,360,355.8,33.6,4800,71,Pass
+B26-0258,2026-04-23,Night,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.27,4433,400,-,29.1,4400,49,Pass
+B26-0077,2026-11-28,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.3,9398,360,360.9,35.4,3450,14,Pass
+B26-0971,2026-08-01,Evening,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.55,4514 cP,400,402.3,27.2,4800,71,Pass
+B26-0308,2026-05-02,Night,Line 3,Keratin Conditioner,Conditioner   ,Omar Said,3.91,8046,360,null,N/A,1650,2,Pass
+B26-0739,2026-09-28,Evening,Line 1,Hair Styling Gel,Gel,Ahmed Ali,6.61,18588,300,294.1,28.4,3850,54,P
+B26-0140,08 Jun 2026,Morning,Line 1,Coffee Body Scrub,Scrub,Ahmed Ali,5.98,30618,250,251.9,33.6,2900,29,Pass
+B26-0330,26 Oct 2026,Evening   ,Line 3,Hair Styling Gel,Gel,Omar Said,6.39,18157,300,291.5,29.7,2100,19,Fail
+B26-0480,2026-10-19,Night,Line 3,Keratin Conditioner,Conditioner,Omar Said,3.93,8720,360,358.1,35.0,2150,14,Pass
+B26-0969,2026-08-04,Evening,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.89,33533,250,248.6,31.8,4500,73,Pass
+B26-0432,2026-10-14,Evening,L2,Coffee Body Scrub,Scrub   ,Youssef Nabil,5.76,31672,250,248.6,33.2,2700,29,Pass
+B26-0535,27/02/2026,Night,Line 1,Keratin Conditioner,Conditioner,  Mona Hassan,-,9123,360,360.6,35.6,4700,83,Pass
+B26-0400,2026-06-06,Morning,Line 1,Argan Shampoo,Shampoo,Mona Hassan,5.57,4628,400,407.6 g,29.8,4750,40,Pass
+B26-0304,2026-11-26,Evening,Line 3,Keratin Conditioner,Conditioner,Omar Said,4.21,9576,360,356.5,33.2,1600,8,Pass
+B26-0411,21/01/2026,Night,Line 3,ARGAN SHAMPOO,shampoo,Mona Hassan,5.69,4466,400,398.3,28.3,3250,45,passed
+B26-0051,2026-05-20,Morning,Line 2,Keratin Conditioner,Conditioner,Sara Adel,"3,96",10142,360,362.2,35.4,3950,36,P
+B26-0286,2026-05-11,Morning,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,4.19,9195,360,350.9,34.7,4750,46,Fail
+B26-0208,2026-01-02,Night,Line 2,Keratin Conditioner,Conditioner,Mona Hassan,4.67,,360,348.0,32.7,4200,58,Fail
+B26-0435,2026-09-04,evening,Line 3,Argan Shampoo,Shampoo,Youssef Nabil,5.56,4578 cP,400,389.7,26.4,2950,40,Fail
+B26-0625,2026-08-01,Evening,Line 1,Moisturizing Cream,Cream,Youssef Nabil,6.19,26789,200,201.4,null,4500,81,Pass
+B26-0554,26 Feb 2026,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.98,32707 cP,250,245.4,32.2,4000,78,Pass
+B26-0804,19/07/2026,Night,Line 3,argan shampoo,Shampoo,Sara Adel,5.59,5106,400,397.3,30.7,4250,61,Fail
+B26-0957,2026-10-18,Morning,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,6.09,30556,250,244.9,-,3800,58,Pass
+B26-0770,18/02/2026,Evening,Line 2,Moisturizing Cream,Creem,Ahmed Ali,5.98,23376,200,197.8,40.5,1700,21,Pass
+B26-0930,16/02/2026,Evening,Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.1,8854,360,362.0,35.2,4650,34,passed
+B26-0634,25/05/2026,Morning,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.66,16986,300,303.0,26.2,2150,45,Pass
+B26-0482,2026-10-09,Night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.57,31858,250,249.9,30.2,4250,77,Pass
+B26-0651,2026-06-05,Night,  Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.13,8803,360,N/A,36.2,4650,59,P
+B26-0170,2026-11-22,Night,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,4.63,9485,360,359.1,33.5,2050,14,Pass
+B26-0815,25/11/2026,Evening,Line 1,Hair Styling Gel,Gel,Mona Hassan,null,16421,300,304.4,29.4,4300,53,Pass
+B26-0992,21/01/2026,Night,Line 2,Hair Styling Gel,Gel,Omar Said,6.41,17880,300,300.6,25.2,4150,57,Pass
+B26-0163,2026-09-23,Night,Line 2,Moisturizing Cream,cream,Mona Hassan,5.79,26465,200,199.9,41.2,4350,58,Pass
+B26-0910,2026-09-05,Night,Line 1,Argan Shampoo,Shampoo,Omar Said,5.35,3863,400,405.4,29.7,3250,38,failed
+B26-0171,2026-10-25,MORNING,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.68,19522,300,299.1,26.0,1750,21,Pass
+B26-0802,06/04/2026,Night,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.38,,400,410.0,29.2,3350,47,Pass
+B26-0711,29/11/2026,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,N/A,10208,360,363.4,33.5,2050,21,F
+B26-0236,2026-07-01,Evening,Line 2,Argan  Shampoo,Shampo,Sara Adel,5.59,4099 cP,400,397.8,30.6,1550,3,Pass
+B26-0961,2026-10-15,Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.56,4084,400,406.3,31.0,2400,13,Pass
+B26-0685,2026-08-09,Morning,Line 1,Keratin Conditioner,Conditioner,omar said,4.38,,360,363.5,35.0,2700,20,Pass
+B26-0546,2026-08-25,Morning,Line 2,Moisturizing Cream,Cream,Ahmed Ali,6.02,25806,200,198.4 g,38.9,4750,82,Pass
+B26-0049,2026-11-10,Evening,Line 2,Moisturizing Cream,Cream,Omar Said,6.18,21611,200,195.3,41.5,4350,80,Fail
+B26-0995,2026-03-29,Morning,Line 2,Keratin Conditioner,  Conditioner,Ahmed Ali,4.5,9531,360,363.0,32.4,4900,115,Hold
+B26-0544,2026-06-08,Morning,Line 3,Moisturizing Cream,Cream,omar said,5.96,23897,200,196.5,-,2900,37,Pass
+B26-0577,2026-01-18,Morning,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.76,4681,400,400.0,31.6,4650,75,Pass
+B26-0156,28/11/2026,Evening,Line 1,Argan  Shampoo,Shampoo,N/A,5.39,4607,400,404.2,30.6,3600,7,Pass
+B26-0799,26/07/2026,Evening,Line 3,Moisturizing Cream,Cream,Youssef Nabil,6.03,22328 cP,200,199.0,-,1700,24,Pass
+B26-0616,04 Apr 2026,Morning,Line 1,Coffee Body Scrub,SCRUB,Ahmed Ali,5.72,33959,250,N/A,31.2,2450,12,Fail
+B26-0539,2026-04-09,Morning,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,4.14,9756,360,360.9,32.8,3200,45,Pass
+B26-0363,2026-07-03,Evening,Line 2,Coffee Body Scrub,Scrub,Sara Adel,6.23,26781,250,249.4,34.4,3850,51,Pass
+B26-0866,18/01/2026,Night,Line 3,keratin conditioner,Conditioner,Sara Adel,3.88,9464,360,362.9,34.3,2600,47,Pass
+B26-0752,15 Jan 2026,Morning,Line 3,Moisturizing Cream,Cream,Mona Hassan,6.19,23932,200,201.0,40.9,2100,19,Pass
+B26-0204,01 Aug 2026,Evening,line 2,Hair Styling Gel,Gel,Ahmed Ali,"6,64",17581,300,300.3,25.4,1600,22,Pass
+B26-0018,2026-04-28,Night,Line 2   ,Argan Shampoo,Shampoo,Mona Hassan,5.42,4572,400,400.5,29.1,3250,56,Pass
+B26-0795,05 Jan 2026,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.82,28304,250,244.2,36.2,4050,63,Pass
+B26-0228,13 Jul 2026,Evening,Line 3,Moisturizing Cream,Creem,Omar Said,5.64,24437,200,199.7,40.9,4650,56,Pass
+B26-0697,2026-03-20,Morning,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,6.04,30420,250,249.1,30.3,3200,36,Pass
+B26-0146,2026-03-17,Morning,Line 2,Hair Styling Gel,Gel,Ahmed Ali,null,18269,300,298.6,30.3,3700,26,Pass
+B26-0200,24 Nov 2026,Evening,Line 1,Argan Shampoo,Shampoo,Sara Adel,5.53,4727,400,-,29.2,2350,22,Pass
+B26-0524,2026-02-03,Evening,Line 3,Hair Styling Gel,Gel,  Mona Hassan,6.31,17819,300,301.9,27.6,4850,39,Pass
+B26-0408,2026-05-29,Night,L1,Hair Styling Gel   ,Jel,Youssef Nabil,6.57,18990,300,303.2,29.2,1550,22,Pass
+B26-0896,17 Jan 2026,  Morning,Line 2,Coffee Body Scrub,Scrub,SARA ADEL,5.92,30747,250,251.7,29.8,3200,41,Pass
+B26-0517,13/02/2026,Morning,Line 2,coffee body scrub,Scrub,Youssef Nabil,5.59,29691,250,250.9,30.3,2500,N/A,Pass
+B26-0940,2026-04-19,Night,Line 2,Keratin Conditioner,Conditioner,Sara Adel,4.26,8826,360,360.9,32.8,1950,34,PASS
+B26-0567,2026-11-25,Night,Line 1,Argan Shampoo,Shampoo,Sara Adel,5.46,5080,400,405.1,30.5,4500,42,Pass
+B26-0447,21/06/2026,Night,Line 3,Moisturizing Cream,Cream,Mona Hassan,5.99,26651,200,195.9,39.0,3700,53,Pass
+B26-0464,2026-02-06,Morning,Line 1,Moisturizing Cream,Cream,Mona Hassan,6.37,23932,200,199.6,40.9,3900,37,Pass
+B26-0315,2026-09-12,Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.73,4902,400,401.0,null,2550,9,Pass
+B26-0356,2026-10-01,Morning,Line 3,Coffee Body Scrub,Scurb,Ahmed Ali,5.98,27983,250,247.2,32.7,1600,20,Pass
+B26-0980,02 Mar 2026,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.95,5491,400,397.7,null,4950,62,failed
+B26-0303,2026-11-11,Evening,Line 1,Argan Shampoo,Shampoo,Sara Adel,null,4338,400,398.6,31.5,5000,49,Pass
+B26-0730,2026-11-16,Morning,Line 2,Hair Styling Gel,Gel,Ahmed Ali,6.42,18436,300,294.9,27.0,4050,8,PASS
+B26-0564,2026-03-09,Night,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.89,28741,250,248.4,31.9,2600,52,Pass
+B26-0124,2026-05-20,Night,Line 3,Moisturizing Cream,Cream,Omar Said,"6,32",25450,200,202.8,39.6,4600,64,Pass
+B26-0114,2026-08-16,Night,Line 3,Moisturizing Cream,Cream,null,6.09,25643,200,200.4,39.6,3250,35,Pass
+B26-0469,13/09/2026,Night,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.46,9475,360,373.3 g,32.8,1850,34,Fail
+B26-0233,09 Sep 2026,Morning,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.04,27199,200,198.9,40.7,3900,70,Pass
+B26-0097,2026-10-28,Evening,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.63,35117,250,248.8,30.5,3400,46,F
+B26-0130,2026-09-29,Morning,Line 1,Argan Shampoo,Shampoo,mona hassan,5.34,3816,400,399.3,28.6,2400,44,failed
+B26-0557,2026-08-22,Evening,Line 2,Moisturizing Cream,Cream,Omar Said,6.27,23327,200,203.0,39.1,4400,24,Pass
+B26-0888,2026-06-26,Night,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.67,18074,300,305.9,30.7,4850,44,Pass
+B26-0658,28/03/2026,Evening,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,N/A,31851,250,250.3,29.1,4750,68,Pass
+B26-0437,2026-07-01,Night,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.86,32689,250,252.0,34.3,2700,23,Pass
+B26-0960,04/09/2026,Night,Line 3,Moisturizing Cream,Cream,Sara Adel,6.31,22357,200,200.6,41.2,3750,69,Pass
+B26-0801,18/06/2026,Night,Line 3,Argan Shampoo,Shampoo,Sara Adel,5.28,4353,400,401.7,29.6,2150,22,passed
+B26-0065,13/05/2026,Morning,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.56,33648,250,249.3,30.9,1550,13,Pass
+B26-0870,2026-09-29,Morning,Line 3,Hair Styling Gel,Gel,Ahmed Ali,6.87,16479,300,300.3,26.0,2250,17,Pass
+B26-0532,2026-10-12,Morning,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.77,28601,250,249.5,30.9,3750,14,Pass
+B26-0782,2026-04-12,Morning,Line 1,Keratin Conditioner,Conditioner,,3.84,8905,360,363.0,null,5000,75,Pass
+B26-0351,15/02/2026,Morning,Line 3,Moisturizing Cream,Cream,Omar Said,,null,200,197.7,40.7,4550,49,Pass
+B26-0921,2026-08-21,Morning,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,-,8096 cP,360,364.3,36.1,1550,12,Fail
+B26-0956,19 Apr 2026,Evening,Line 1,Moisturizing Cream,Cream,Mona Hassan,6.19,24412,200,197.4,N/A,2450,32,Pass
+B26-0680,30/07/2026,Morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.61,18292,300,297.0,25.6,3150,41,Pass
+B26-0468,05/05/2026,Evening,Line 1,Moisturizing Cream,CREAM,Mona Hassan,6.12,25511,200,null,40.4,2450,15,Pass
+B26-0563,2026-03-28,Night,Line 1,Hair Styling Gel,Gel,Omar Said,6.21,17186,300,298.5,30.4,1650,19,Pass
+B26-0791,28/04/2026,Evening,Line 2,coffee body scrub,Scrub,OMAR SAID,5.59,28817 cP,250,247.7,30.9,4450,33,Pass
+B26-0500,15/02/2026,Morning,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.48,18577,300,303.9,24.7,1600,23,Pass
+B26-0827,2026-04-04,Morning,L1,Coffee Body Scrub,Scrub,  Ahmed Ali,5.78,30081,250,250.8,31.6,2700,72,Hold
+B26-0350,2026-11-20,Morning,line 3,Coffee Body Scrub,Scrub,Mona Hassan,6.14,31814,250,249.8,33.5,2800,39,Pass
+B26-0262,2026-04-16,Morning,Line 2,Keratin Conditioner,Conditioner,Omar Said,72,9443,360,352.8,33.3,4900,45,Pass
+B26-0191,2026-04-14,Morning,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.28,8557,360,356.8,34.5,2150,15,passed
+B26-0861,2026-03-23,Night,Line 3,Coffee Body Scrub,Scrub,Omar Said,6.08,N/A,250,247.6,33.9,3700,45,Pass
+B26-0346,07/03/2026,Night,Line 1,Moisturizing Cream,Cream   ,Mona Hassan,5.62,24839,200,196.1,36.9,3600,28,pass 
+B26-0527,03 Apr 2026,morning,Line 3,Moisturizing Cream,Cream,Mona Hassan,6.12,24149,200,199.6,41.0,2250,42,passed
+B26-0787,18/04/2026,Night,Line 3,Moisturizing Cream,Creem,Omar Said,5.95,21964,200,200.8 g,38.0,2550,9,Pass
+B26-0672,2026-03-31,Evening,Ln-3,Argan  Shampoo,Shampoo,Omar Said,5.16,4556,400,403.7,27.5,1850,32,Pass
+B26-0287,2026-01-24,Night,Line 3,Keratin Conditioner,Conditioner,Sara Adel,3.99,9109,360,365.9,37.8,1700,2,Pass
+B26-0763,23 May 2026,Morning,Line 1,Argan Shampoo,Shampoo,Omar Said,5.27,4345,400,393.3,29.3,2600,37,Pass
+B26-0121,03/04/2026,Evening,Line  1,Argan Shampoo,Shampoo,Mona Hassan   ,5.45,5028,400,403.9,29.3,2650,43,Pass
+B26-0977,23/11/2026,Morning,Line 1,Argan Shampoo,Shampoo,Ahmed Ali,5.94,4439,400,408.4,32.2,2250,34,P
+B26-0559,2026-07-07,Night,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.56,18073,300,296.6,28.2,4550,63,Pass
+B26-0270,12/02/2026,Night,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.67,26851,250,254.7,null,3450,56,Pass
+B26-0381,30/06/2026,Morning,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.23,4341,400,407.1,29.2,4900,48,Pass
+B26-0465,2026-08-15,Evening,Line 2,Moisturizing Cream,Cream,Omar Said,6.01,30647,200,201.2,42.3,2100,0,Fail
+B26-0220,24/01/2026,Evening,Line 1,Moisturizing Cream,Cream,Mona Hassan,5.81,23856,200,199.4,40.7,4150,62,Pass
+B26-0463,04 Aug 2026,Morning,Line 1,Coffee Body Scrub,Scrub,Omar Said,5.65,33486,250,253.3,32.0,1700,12,Pass
+B26-0416,2026-10-21,Night,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.58,4614,400,402.3,31.6,4050,37,Pass
+B26-0917,2026-05-12,Night,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.47,8861,360,367.4,34.7,2150,22,Pass
+B26-0837,2026-07-23,Night,Line 2,Moisturizing Cream,Cream,Youssef Nabil,5.84,20447,200,204.6,41.6,4200,61,Fail
+B26-0644,2026-08-27,Morning,Line 2,Argan Shampoo,Shampoo,Sara Adel,5.62,4630,400,401.7,30.2,1750,7,Pass
+B26-0193,01 Sep 2026,Night,Ln-1,Moisturizing Cream,Cream,Youssef Nabil,5.85,25164,200,202.1,39.7,1850,25,Pass
+B26-0353,08/03/2026,Night,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,6.01,31494,250,249.6,32.5,1750,18,Pass
+B26-0879,2026-02-26,Morning,line 2,Hair Styling Gel,Gel,Ahmed Ali,6.41,16821,300,299.3,350,3600,44,P
+B26-0496,2026-06-06,Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.34,4435,400,400.3,30.5,2800,50,Pass
+B26-0493,2026-08-09,Evening,L3,Coffee Body Scrub,Scrub,Ahmed Ali,5.58,34270,250,253.8,33.2,4200,41,Fail
+B26-0586,19 Feb 2026,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,6.12,28763,250,250.5,29.7,2150,15,Pass
+B26-0012,2026-05-31,Night,L1,Argan Shampoo,Shampoo,Youssef Nabil,5.4,4182,400,402.1,32.9,3150,28,Pass
+B26-0963,2026-03-06,Morning,Line 3,Moisturizing  Cream,Cream,Sara Adel,5.79,23133,200,199.4,39.8,2700,17,Pass
+B26-0407,27/07/2026,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.52,17134,300,302.7,28.3,4950,17,Pass
+B26-0166,2026-09-10,Morning,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,3.95,9789,360,360.9,33.2,5000,93,Pass
+B26-0244,2026-08-18,Night,Line 1,Argan Shampoo,Shampoo,Omar Said,5.82,4859,400,399.7,28.6,4150,64,Pass
+B26-0898,2026-01-11,Night,Line 2,  Argan Shampoo,Shampoo,Sara Adel,5.49,4703,400,403.1,32.3,1800,22,Pass
+B26-0856,2026-10-23,Evening,Line 2,Moisturizing Cream,Cream,Omar Said,5.89,24876,200,197.9,39.2,3950,40,Pass
+B26-0035,2026-07-01,Morning,Line 1,Argan Shampoo   ,SHAMPOO,Sara Adel,5.59,3857,400,394.4,31.2,2450,37,Fail
+B26-0650,20/02/2026,Evening,Line 3,Argan Shampoo,Shampoo,Omar Said,5.6,4454,400,391.0,29.7,2600,null,Pass
+B26-0943,23 Nov 2026,Morning,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.35,8798,360,364.8,36.0,1750,6,Pass
+B26-0015,10 Feb 2026,Night,line 1,Hair Styling Gel,Gel,Omar Said,6.72,18745,300,305.5,29.1,2300,36,Pass
+B26-0187,2026-09-23,Night,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.25,9538,360,357.2,33.4,3500,60,Pass
+B26-0203,2026-03-18,Morning,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.72,20125,300,294.9,28.8,4600,78,Pass
+B26-0814,2026-03-20,Morning,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,6.05,28775,250,250.7,31.3,4900,8,Pass
+B26-0050,23 Nov 2026,Morning,Line 3,Keratin Conditioner,Conditioner,Omar Said,3.98,8813,360,367.4,33.9,4300,53,Pass
+B26-0648,2026-03-04,Night,Line 2,Moisturizing Cream,Cream,Omar Said,6.24,25197,200,202.5,37.4,3200,38,Pass
+B26-0395,2026-03-20,Night,Line 1,Argan Shampoo,Shampoo,Omar  Said,5.85,4574,400,401.8,30.1,2600,35,Pass
+B26-0819,2026-07-25,Morning,Line 1,Argan Shampoo,Shampoo,Sara Adel,55,4459,400,400.8,31.0,3250,29,PASS
+B26-0766,2026-08-27,Evening,Line 2,Hair Styling Gel,Gel,Youssef Nabil,6.35,16479,300,300.1,30.3,1800,25,Pass
+B26-0040,2026-11-07,  Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,6.07,25863,200,199.9,40.8,1750,17,passed
+B26-0872,2026-01-18,Evening,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,5.91,30934,250,250.8,30.8,2550,62,Hold
+B26-0755,03/11/2026,Morning,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil   ,5.8,33170,250,255.8,32.0,2850,19,Pass
+B26-0594,2026-01-23,Morning,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,3.88,9565,360,361.4,35.3,4400,69,Pass
+B26-0149,2026-01-10,Morning,Line 2,Argan Shampoo,Shampoo,Ahmed Ali,5.48,5097,400,392.6,null,4850,21,FAIL
+B26-0678,2026-11-05,Night,Line 3,Moisturizing Cream,Cream,Mona Hassan,5.7,24713,200,197.0,38.9,1800,33,Pass
+B26-0384,19/07/2026,Evening,Line 2,Hair Styling Gel,Gel,Sara Adel,6.77,18171,300,306.3,28.4,1800,14,PASS
+B26-0433,2026-05-14,Evening,Line 3,Argan Shampoo,Shampoo,Youssef Nabil,5.62,4833,400,394.7,29.4,3650,74,P
+B26-0336,2026-01-17,Night,Line 2,Keratin Conditioner,Conditioner,,4.16,7643 cP,360,362.6,34.7,4450,36,Fail
+B26-0135,2026-11-06,Night,Line 1,Coffee Body Scrub   ,Scrub,Ahmed Ali,5.68,30183,250,251.3,32.3,3650,51,Pass
+B26-0779,2026-03-25,Evening,Line 3,Coffee Body Scrub,Scrub,MONA HASSAN,6.16,32627,250,253.0,31.1,1500,10,P
+B26-0274,2026-06-29,Morning,Line  1,Moisturizing Cream,Cream,Ahmed Ali,6.12,24575,200,196.7,40.9,4300,69,PASS
+B26-0905,2026-05-10,Morning,Line 2,Keratin Conditioner,Conditioner,OMAR SAID,4.4,8808,360,359.3,35.6,1550,13,P
+B26-0592,03/08/2026,Night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.6,31538,250,250.1,33.4,2100,33,Pass
+B26-0530,19/06/2026,Night,Ln-1,Keratin Conditioner,Conditioner,Sara Adel,4.5,9715,360,351.6,33.3,1700,21,Pass
+B26-0533,23 Jun 2026,Evening   ,Line 3,Argan Shampoo,Shampoo,Omar Said,5.81,4454,400,403.4,28.4,3950,51,Pass
+B26-0605,2026-11-17,Evening,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,"5,5",30661,250,250.7,31.6,3600,28,Pass
+B26-0958,2026-08-05,Morning,Line 2,Argan Shampoo,Shampoo,Sara Adel,4.91,4444,400,406.8,30.5,4050,52,failed
+B26-0474,03/05/2026,Night,Line 3,Hair Styling Gel,Gel,Sara Adel,6.6,17804,300,301.2,30.7,2700,27,pass 
+B26-0728,2026-01-19,Evening,LINE 2,Moisturizing Cream,Cream,Sara Adel,6.57,23659,200,197.1,40.4,4800,52,Fail
+B26-0337,04/05/2026,Evening,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.29,4803,400,404.3,32.7,5000,51,P
+B26-0309,2026-10-16,Morning,Line 1,Hair Styling Gel   ,Gel,Ahmed Ali,6.84,20389,300,303.4,25.7,4650,41,Fail
+B26-0941,2026-11-25,Morning,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.62,31154,250,252.7,32.5,4200,53,passed
+B26-0830,13/07/2026,Evening,Line 1,Moisturizing Cream,Cream,Sara Adel,5.97,25932,200,4000,37.6,2450,28,Pass
+B26-0190,16 Mar 2026,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,6.08,29565,250,252.4,31.7,4300,32,Pass
+,,,,,,,,,,,,,,
+B26-0257,2026-07-16,Morning,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.45,8831,360,353.4,35.1,4150,44,Pass
+B26-0232,2026-06-27,Evening,Line 1,Hair Styling Gel,Gel,Omar Said,6.82,19274,300,301.3,28.7,4000,32,Pass
+,,,,,,,,,,,,,,
+B26-0256,28 May 2026,Morning,Line 2,Moisturizing Cream,Cream,Mona Hassan,5.7,25967,200,201.6,39.5,3750,46,Pass
+B26-0108,27/11/2026,morning,Line 3,Hair Styling Gel,  Gel,Mona Hassan,6.55,17198,300,302.8,28.3,4400,63,Pass
+B26-0630,2026-09-04,Evening,Line 3,Hair Styling Gel,Gel,youssef nabil,6.53,15675,300,,26.8,2250,17,Pass
+B26-0909,2026-05-10,Night,Line 1,Hair Styling Gel,Gel,Sara Adel,6.79,16660,300,302.6,26.4,3700,60,Pass
+B26-0290,2026-08-22,Evening,Line 2,  Hair Styling Gel,Gel,Youssef Nabil,6.22,18842,300,300.1,26.8,3050,null,Pass
+B26-0177,12/01/2026,Night,line 3,Moisturizing Cream,Cream,Sara Adel,6.19,25937,200,198.3,40.3,3750,59,Pass
+B26-0735,26 May 2026,Evening,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,5.6,26655,250,248.5,31.6,3900,32,Pass
+B26-0098,2026-10-20,Evening,Line 1,Moisturizing Cream   ,Cream,Youssef Nabil,6.21,24073,200,201.6,39.9,4000,43,Pass
+B26-0762,2026-09-10,Morning,Line 1,Keratin  Conditioner,Conditioner,Sara Adel,"4,58",9168,360,359.8,32.7,2800,34,Pass
+B26-0085,28 Jul 2026,Night,Ln-2,Hair Styling Gel,Gel,Youssef Nabil,7.07,20171,300,303.4,27.1,2250,23,Fail
+B26-0676,2026-04-18,Morning,Line 2,Coffee Body Scrub,Scrub,Ahmed Ali,5.58,30787,250,248.6,30.8,4100,55,Pass
+B26-0231,2026-03-25,Morning,Line 3,Coffee Body Scrub,Scrub,Ahmed Ali,5.54,,250,252.6 g,30.2,4950,38,PASS
+B26-0147,15 Sep 2026,Night,Line 2,Moisturizing Cream,Cream,Mona  Hassan,5.85,26230,200,201.5,40.5,3500,72,Pass
+B26-0825,12/06/2026,Night,Line 2,Coffee Body Scrub,Scrub,Omar Said,5.57,27213,250,241.8,31.5,3300,39,Fail
+B26-0133,29 Jan 2026,Morning,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.45,18396,300,299.0,28.1,3850,49,passed
+B26-0528,2026-08-01,Night,Line 1,Hair Styling Gel,Gel,Omar Said,6.55,17026,300,301.7,26.0,1550,14,Pass
+B26-0829,12 Apr 2026,Evening,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.2,9392,360,360.0,36.2,4350,66,Pass
+B26-0129,24/02/2026,Morning,Line 1,Moisturizing Cream,Cream,Youssef Nabil,6.01,27331,200,197.6,39.8,3450,41,Pass
+B26-0201,2026-07-11,Night,Line 1,Hair Styling Gel,Gel,Youssef Nabil,6.26,18802,300,295.6,28.3,2850,35,Pass
+B26-0585,06/02/2026,Morning,Line 1,Keratin Conditioner,Conditioner,Ahmed Ali,4.32,9079,360,357.2,N/A,1750,21,P
+B26-0873,2026-06-03,Night,Line 2,Keratin Conditioner,Conditioner,Youssef Nabil,4.71,9435,360,363.0,null,4900,28,Fail
+B26-0852,2026-03-29,Morning,Line 2,  Keratin Conditioner,Conditioner,Sara Adel,4.13,9018,360,353.7,36.4,1650,24,Pass
+B26-0767,2026-06-11,  Night,Line 2,Moisturizing Cream,Cream,Ahmed Ali,6.14,25037,200,202.7,41.0,1650,25,Pass
+B26-0505,09 Aug 2026,Night,Line 1,Keratin Conditioner,Conditioner,Mona Hassan,4.8,8953,360,366.1,37.8,2500,23,Fail
+B26-0490,21/07/2026,Evening,Line 2,Argan Shampoo,Shampoo,Mona Hassan,55,5017,400,398.5,29.4,4250,46,Pass
+B26-0099,2026-11-07,Night,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.49,3904,400,406.8,28.5,2950,24,Fail
+B26-0734,2026-01-03,Night,Line 1,Hair Styling Gel,Gel,Omar Said,6.59,14559,300,303.0,29.5,4900,0,Fail
+B26-0685,2026-08-09,Morning,Line 1,Keratin Conditioner,Conditioner,omar said,4.38,,360,363.5,35.0,2700,20,Pass
+B26-0629,02/04/2026,Night,line 3,Moisturizing Cream,Cream,Omar Said,5.66,25136,200,200.0,40.8,3250,0,Pass
+B26-0375,2026-08-23,Night,Line 1,Keratin Conditioner,Conditioner,Sara Adel,4.26,8634,360,356.2,37.1,1750,35,Pass
+B26-1000,2026-04-21,Night,Line 2,Argan Shampoo,Shampoo,Omar Said,5.42,4195,400,400.9,28.6,4850,59,Pass
+B26-0673,2026-06-12,Evening,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,,4398,400,400.1,31.2,2400,16,passed
+B26-0331,2026-05-16,  Night,Line 3,Moisturizing Cream,Cream,Sara Adel,5.81,26352,200,199.5 g,39.7,3250,20,Pass
+B26-0132,2026-06-15,Night,L2,Hair Styling Gel,Gel,Omar Said,6.56,19164,300,296.2,28.3,4300,58,Pass
+B26-0264,09 Mar 2026,Evening,Line 1,Keratin Conditioner,Conditioner,Youssef Nabil,4.48,9002,360,366.8,36.2,4000,18,pass 
+B26-0925,25 Apr 2026,Night,Line 3,Argan Shampoo,shampoo,Ahmed Ali,5.73,4549,400,404.2,31.7,2900,54,Pass
+B26-0922,2026-03-09,Morning,line 1,Argan Shampoo,Shampoo,Youssef Nabil,5.37,4501,400,402.0,31.3,1550,27,Pass
+B26-0481,2026-08-07,Night,Line 2,Moisturizing Cream,Cream,Omar Said,6.1,24290,200,201.0,41.4,3650,31,Pass
+B26-0983,28/08/2026,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.79,27543,250,247.0,31.9,2700,-,Pass
+B26-0319,24/03/2026,Night,L1,Moisturizing Cream,Cream,Youssef Nabil,5.97,22811,200,200.9,39.6,4550,47,Pass
+B26-0001,13/01/2026,Morning,Line 1,Argan Shampoo,Shampoo,  Mona Hassan,5.49,4264,400,,30.5,4950,81,Pass
+B26-0653,2026-06-11,Evening,LINE 1,Moisturizing Cream,Cream,Omar Said,6.14,23489,200,201.5,40.2,3400,48,pass 
+B26-0829,12 Apr 2026,Evening,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.2,9392,360,360.0,36.2,4350,66,Pass
+B26-0618,25/03/2026,Evening,Line 2,Hair Styling Gel,Gel,Mona Hassan,5.98,17372,300,299.6,31.4,2400,33,Fail
+B26-0878,2026-03-20,Morning,Line 2,Moisturizing Cream,Cream,Ahmed Ali,5.88,23752,200,203.9,37.2,3050,63,Pass
+B26-0138,2026-02-11,Morning,Line 3,Coffee Body Scrub,Scrub,-,6.14,28993,250,249.2,29.7,4000,90,Hold
+B26-0451,27 Nov 2026,Morning,Line 1,Hair Styling Gel,Gel,Mona Hassan   ,6.14,19608 cP,300,301.6,24.5,4800,81,Pass
+B26-0550,2026-02-05,Evening,Line 3,Moisturizing Cream,Cream,Ahmed Ali,6.09,22829,200,197.9,37.7,3550,23,Pass
+B26-0920,08/06/2026,Morning,LINE 1,Argan Shampoo,Shampoo,Sara Adel,5.74,,400,402.6,28.4,1900,30,Pass
+,,,,,,,,,,,,,,
+B26-0877,06/02/2026,Night,Line 3,Keratin Conditioner,Conditioner,Mona Hassan,4.08,8637,360,355.8 g,,3850,20,Pass
+B26-0426,2026-03-12,Morning,Line 1,moisturizing cream,Cream,Youssef Nabil,"5,91",26573,200,197.2,40.0,2500,16,Pass
+B26-0476,24 Feb 2026,Night,Line 3,Keratin Conditioner,Conditioner,Youssef Nabil,4.14,8713,360,360.2,32.4,4600,36,Pass
+B26-0488,28 Jun 2026,Night,Line 3,Coffee Body Scrub,Scrub,Youssef Nabil,5.89,31632,250,247.8,32.7,2950,32,PASS
+B26-0116,09 Aug 2026,Night,Line 1,Keratin Conditioner,Conditioner,Omar Said,4.4,8567,360,360.9,34.1,4150,69,Pass
+B26-0068,2026-06-06,Night,Line 1,Coffee Body Scrub,Scrub,Mona Hassan,5.79,29990,250,251.5,32.3,4900,70,Pass
+B26-0430,2026-11-03,Morning,Line 3,Argan Shampoo,Shampoo,Ahmed Ali,5.81,4013,400,399.5,28.3,3800,26,Pass
+B26-0095,2026-04-03,Morning,Line 2,Hair Styling Gel,Gel,Omar Said,6.54,18447,300,303.4,26.5,3000,null,Pass
+B26-0229,2026-02-18,Night,Line 2,Hair Styling Gel,Gel,Youssef Nabil,6.89,16265,300,301.0 g,31.2,4500,47,Pass
+B26-0919,08/07/2026,Night,Line 1,Moisturizing Cream,Cream,Omar Said,6.15,26604,200,197.3,40.0,2600,2655,Pass
+B26-0358,2026-11-07,Evening,Line 1,Hair Styling Gel,Gel,Ahmed Ali,6.81,17600,300,296.4,29.4,2250,18,Pass
+B26-0016,2026-11-07,Night,Line 2,Hair Styling Gel   ,Gel,Sara Adel,6.68,17230,300,301.2,25.6,2750,27,Pass
+B26-0103,13/10/2026,Evening,Line 3,Moisturizing Cream,  Cream,Sara Adel,5.74,27311,200,null,999,4400,27,Pass
+B26-0162,21/10/2026,Morning,Line 3,Argan Shampoo,Shampoo,Mona Hassan,5.3,4695,400,403.5,N/A,2200,34,Pass
+B26-0174,2026-03-15,Morning,  Line 2,Hair Styling Gel,Gel,Youssef Nabil,6.69,17231,300,305.3,27.7,4050,8,Pass
+B26-0538,22 Feb 2026,  Night,Line 1,Argan Shampoo,Shampoo,Omar Said,5.23,4041,400,399.1,29.2,3450,62,Pass
+B26-0740,2026-10-20,Evening,line 2,COFFEE BODY SCRUB,Scrub,Sara Adel,5.75,29371,250,253.5,32.9,3850,57,Pass
+B26-0613,2026-04-07,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,6.21,31639,250,-,35.6,3600,29,Pass
+B26-0781,2026-01-06,Evening,Line 1,Coffee  Body  Scrub,Scrub,Ahmed Ali,5.85,30231,250,251.9,32.8,2700,12,Pass
+B26-0387,2026-03-30,Evening,Line 1,keratin conditioner,conditioner,omar said,4.19,8683,360,363.4,35.3,3150,52,Pass
+B26-0553,2026-10-26,Morning,Line 1,Argan Shampoo,Shampoo,Youssef Nabil,6.14,4547,400,397.9,30.4,3350,73,F
+B26-0048,2026-10-13,Night,Line 3,Argan Shampoo,Shampoo,Omar Said,5.35,4503,400,409.3,27.4,4850,69,Pass
+B26-0959,2026-09-26,Morning,Line 1,Moisturizing Cream,Cream,Omar Said,6.1,28606 cP,200,200.3,40.5,4200,31,Fail
+B26-0936,01 Nov 2026,Morning,Line 3,Moisturizing Cream,CREAM,Sara Adel,"6,25",25297,200,199.6,39.6,1950,26,Pass
+B26-0148,2026-01-20,Evening,Line 3,Keratin Conditioner,Conditioner,Ahmed Ali,4.02,8727,360,367.9,34.7,4500,42,Pass
+B26-0893,2026-04-06,Morning,Line 2,Coffee Body Scrub,Scrub,  Ahmed Ali,5.78,30161,250,248.2,32.4,4850,44,Pass
+B26-0753,18/10/2026,Morning,Line 3,Coffee Body Scrub,Scrub,Sara Adel,5.72,30486,250,248.7,31.2,2400,-,Pass
+B26-0036,2026-04-02,Evening,L1,Argan Shampoo,Shampoo,Ahmed Ali,5.43,4476,400,395.7,32.4,3050,25,Pass
+B26-0482,2026-10-09,Night,Line 2,Coffee Body Scrub,Scrub,Youssef Nabil,5.57,31858,250,249.9,30.2,4250,77,Pass
+B26-0911,17/10/2026,MORNING,Line 1,Argan Shampoo,Shampoo,Sara Adel,6.05,4814,400,403.2,32.6,4650,37,Fail
+B26-0677,2026-08-30,Night,Line 1,Moisturizing Cream,Cream,Omar Said,5.96,21014,200,198.8,41.4,2100,32,Fail
+B26-0340,10 May 2026,Evening,Line 2,Keratin Conditioner,Conditioner,Omar Said,4.22,7828,360,353.5,34.5,3250,14,Fail
+B26-0027,2026-09-25,Evening,Line 2,Hair Styling Gel,Gel,Omar Said,6.43,18895 cP,300,298.5,26.9,3150,19,Pass
+B26-0803,2026-01-30,Night,Line 2,Moisturizing Cream   ,Cream,sara adel,5.98,25191,200,197.6,42.9,4000,53,Pass
+B26-0030,2026-06-03,Night,Line 3,Hair Styling Gel,Gel,Mona Hassan,6.08,18535,300,299.3,28.8,2150,19,Pass
+B26-0329,2026-10-10,Morning,Line 1,Moisturizing Cream,Cream,Youssef Nabil,5.92,26249,200,195.3,40.8,4800,59,Pass
+B26-0637,2026-06-25,Morning,Line 2,Hair Styling Gel,Gel,Mona Hassan,6.59,18948,300,299.9,27.2,2300,31,Pass
+B26-0272,05/08/2026,Morning,Line 2,Argan Shampoo,Shampoo,Omar Said,5.47,4376,400,394.9,30.1,2150,30,Pass
+B26-0862,2026-04-10,Night,Line 2,Coffee Body Scrub,Scrub,Sara Adel,5.58,29199,250,246.4,33.1,1800,26,Pass
+B26-0931,2026-11-22,Evening,Line 3,Hair Styling Gel,Gel,Youssef Nabil,6.3,19963,300,298.5,27.1,4150,25,Pass
+B26-0383,2026-02-01,Night,Line 3,Keratin Conditioner,conditioner,Mona Hassan,4.13,8509,360,360.0,34.6,4350,87,Pass
+B26-0641,2026-06-30,Morning,Line 3,Coffee Body Scrub,Scrub,Mona Hassan,5.94,32094,250,249.7,30.9,1900,32,Pass
+B26-0414,2026-03-18,Evening,Line 2,Keratin Conditioner,Conditioner,Ahmed Ali,4.26,9230,360,363.8,34.8,2950,28,Pass
+B26-0314,2026-10-21,Night,Line 1,Argan Shampoo,shampoo,Youssef Nabil,5.75,3713,400,409.7,30.4,3500,41,Fail
+B26-0418,2026-05-16,Morning,Line 2,Hair Styling Gel,Gel,Sara Adel,6.24,18947,300,304.8,29.8,1900,16,Pass
+B26-0844,2026-02-19,Evening,Line 2,Argan Shampoo,Shampoo,Omar Said,5.64,4635,400,408.3,28.7,3200,52,Pass
+B26-0062,2026-08-10,Morning,Line 3,Argan Shampoo,Shampoo,Youssef Nabil,5.63,4934,400,398.3,31.1,4250,21,Pass
+B26-0333,2026-06-09,Evening,Line 2,Coffee Body Scrub,Scrub,-,5.75,32398,250,249.5,31.4,2950,61,P
+B26-0225,2026-09-30,Night,Line 2,Argan Shampoo,Shampoo,Mona Hassan,5.47,4484,400,396.2,29.8,3300,69,Pass
+B26-0748,12/08/2026,Morning,Line 1,Coffee Body Scrub,Scrub,Youssef Nabil,5.66,30195,250,250.6,30.6,2050,22,Pass
+B26-0372,2026-07-06,Night,Line 3,Coffee Body Scrub,Scrub,Omar Said,5.62,31762,250,245.1,32.8,4500,37,Pass
