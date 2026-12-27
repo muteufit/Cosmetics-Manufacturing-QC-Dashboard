@@ -32,7 +32,3 @@ The raw dataset contained 1,038 rows with significant data quality issues. Using
 * **Data Cleaning & Modeling:** Power BI (Power Query Editor, DAX)
 * **Visualization:** Power BI Desktop
 * **Data Source:** CSV (Manufacturing QC Logs)
-
-## 📂 How to View the Report
-*Because GitHub does not render `.pbix` files natively, you can view the interactive dashboard here:*
-🔗 **[Link to Power BI Web / PDF Version]** *(Note: Publish it to Power BI Service and paste the public link here, or upload a PDF export to the repo and link to it).*
